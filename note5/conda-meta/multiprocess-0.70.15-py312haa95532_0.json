@@ -1,0 +1,634 @@
+{
+  "build": "py312haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "dill >=0.3.7",
+    "python >=3.12,<3.13.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\multiprocess-0.70.15-py312haa95532_0",
+  "files": [
+    "Lib/site-packages/_multiprocess/__init__.py",
+    "Lib/site-packages/_multiprocess/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/COPYING",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/INSTALLER",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/LICENSE",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/METADATA",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/RECORD",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/REQUESTED",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/WHEEL",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/direct_url.json",
+    "Lib/site-packages/multiprocess-0.70.15.dist-info/top_level.txt",
+    "Lib/site-packages/multiprocess/__info__.py",
+    "Lib/site-packages/multiprocess/__init__.py",
+    "Lib/site-packages/multiprocess/__pycache__/__info__.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/connection.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/context.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/forkserver.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/heap.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/managers.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/pool.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/popen_fork.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/popen_forkserver.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/popen_spawn_posix.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/popen_spawn_win32.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/process.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/queues.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/reduction.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/resource_sharer.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/resource_tracker.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/shared_memory.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/sharedctypes.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/spawn.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/synchronize.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/__pycache__/util.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/connection.py",
+    "Lib/site-packages/multiprocess/context.py",
+    "Lib/site-packages/multiprocess/dummy/__init__.py",
+    "Lib/site-packages/multiprocess/dummy/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/dummy/__pycache__/connection.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/dummy/connection.py",
+    "Lib/site-packages/multiprocess/forkserver.py",
+    "Lib/site-packages/multiprocess/heap.py",
+    "Lib/site-packages/multiprocess/managers.py",
+    "Lib/site-packages/multiprocess/pool.py",
+    "Lib/site-packages/multiprocess/popen_fork.py",
+    "Lib/site-packages/multiprocess/popen_forkserver.py",
+    "Lib/site-packages/multiprocess/popen_spawn_posix.py",
+    "Lib/site-packages/multiprocess/popen_spawn_win32.py",
+    "Lib/site-packages/multiprocess/process.py",
+    "Lib/site-packages/multiprocess/queues.py",
+    "Lib/site-packages/multiprocess/reduction.py",
+    "Lib/site-packages/multiprocess/resource_sharer.py",
+    "Lib/site-packages/multiprocess/resource_tracker.py",
+    "Lib/site-packages/multiprocess/shared_memory.py",
+    "Lib/site-packages/multiprocess/sharedctypes.py",
+    "Lib/site-packages/multiprocess/spawn.py",
+    "Lib/site-packages/multiprocess/synchronize.py",
+    "Lib/site-packages/multiprocess/tests/__init__.py",
+    "Lib/site-packages/multiprocess/tests/__main__.py",
+    "Lib/site-packages/multiprocess/tests/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/__main__.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/mp_fork_bomb.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/mp_preload.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_fork.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_forkserver.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_main_handling.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_spawn.cpython-312.pyc",
+    "Lib/site-packages/multiprocess/tests/mp_fork_bomb.py",
+    "Lib/site-packages/multiprocess/tests/mp_preload.py",
+    "Lib/site-packages/multiprocess/tests/test_multiprocessing_fork.py",
+    "Lib/site-packages/multiprocess/tests/test_multiprocessing_forkserver.py",
+    "Lib/site-packages/multiprocess/tests/test_multiprocessing_main_handling.py",
+    "Lib/site-packages/multiprocess/tests/test_multiprocessing_spawn.py",
+    "Lib/site-packages/multiprocess/util.py"
+  ],
+  "fn": "multiprocess-0.70.15-py312haa95532_0.conda",
+  "license": "BSD-3-Clause",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\multiprocess-0.70.15-py312haa95532_0",
+    "type": 1
+  },
+  "md5": "06abb94931d9ea89f5305f22bd610a9e",
+  "name": "multiprocess",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\multiprocess-0.70.15-py312haa95532_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/_multiprocess/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "aba4cf8bc2196a88ee2b2863f2908c7b8f220c391f6c5651ffdca887bce559e5",
+        "sha256_in_prefix": "aba4cf8bc2196a88ee2b2863f2908c7b8f220c391f6c5651ffdca887bce559e5",
+        "size_in_bytes": 321
+      },
+      {
+        "_path": "Lib/site-packages/_multiprocess/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "2aa278ee8d0fa95e8e9c7750c824792dac6dbe69fa0915b953ee6547d4779a89",
+        "sha256_in_prefix": "2aa278ee8d0fa95e8e9c7750c824792dac6dbe69fa0915b953ee6547d4779a89",
+        "size_in_bytes": 180
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/COPYING",
+        "path_type": "hardlink",
+        "sha256": "9f7ff27cb930d2c3202ee07e3d2d6146f4de676d069a33da3166c98cdba83a95",
+        "sha256_in_prefix": "9f7ff27cb930d2c3202ee07e3d2d6146f4de676d069a33da3166c98cdba83a95",
+        "size_in_bytes": 1493
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "7c5997e6be06d3b75b212f7da6e69e7108400e55e3ce3484fbfca4e508533978",
+        "sha256_in_prefix": "7c5997e6be06d3b75b212f7da6e69e7108400e55e3ce3484fbfca4e508533978",
+        "size_in_bytes": 1930
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "7fb4dc8b99adf555505c2594e11001f6b5820a377f48fad0b3b603d9663172df",
+        "sha256_in_prefix": "7fb4dc8b99adf555505c2594e11001f6b5820a377f48fad0b3b603d9663172df",
+        "size_in_bytes": 7351
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "1f9a5075d20d23bbf6d5c1326524b77aa2696cb44b3102d7ec8973a8c24ea079",
+        "sha256_in_prefix": "1f9a5075d20d23bbf6d5c1326524b77aa2696cb44b3102d7ec8973a8c24ea079",
+        "size_in_bytes": 5666
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "683ae059f11de4073b589cc7b2bf74adc306887e0c1db017a025a9c8fe421017",
+        "sha256_in_prefix": "683ae059f11de4073b589cc7b2bf74adc306887e0c1db017a025a9c8fe421017",
+        "size_in_bytes": 102
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "834fbf9fbc95601b94251c709a315bccbf5d658737e5215e55cdf2d3378d4e67",
+        "sha256_in_prefix": "834fbf9fbc95601b94251c709a315bccbf5d658737e5215e55cdf2d3378d4e67",
+        "size_in_bytes": 120
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess-0.70.15.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "aad25cf0635dbe2eacb8da48497d0cca59fd01724162b36e6acd4c0aa44f3ea8",
+        "sha256_in_prefix": "aad25cf0635dbe2eacb8da48497d0cca59fd01724162b36e6acd4c0aa44f3ea8",
+        "size_in_bytes": 27
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__info__.py",
+        "path_type": "hardlink",
+        "sha256": "bd20e7290955e68ee54eefbb5cf15035f4989f7129150a2b361d2f77e1b2490c",
+        "sha256_in_prefix": "bd20e7290955e68ee54eefbb5cf15035f4989f7129150a2b361d2f77e1b2490c",
+        "size_in_bytes": 8218
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5d65010c6a2b5240d6d3887ae317b9d69515f4de60cef4838f7b4d4f67a489fc",
+        "sha256_in_prefix": "5d65010c6a2b5240d6d3887ae317b9d69515f4de60cef4838f7b4d4f67a489fc",
+        "size_in_bytes": 1856
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/__info__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "bd2a431fdcbfa6660ed30273f3d4475053b0227cea8da81b7a1d8969e15bf87f",
+        "sha256_in_prefix": "bd2a431fdcbfa6660ed30273f3d4475053b0227cea8da81b7a1d8969e15bf87f",
+        "size_in_bytes": 7894
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "ae071e5e7082d06299f0e0e97d018ea75a299e097401974dda0b5f41f05b00cd",
+        "sha256_in_prefix": "ae071e5e7082d06299f0e0e97d018ea75a299e097401974dda0b5f41f05b00cd",
+        "size_in_bytes": 2209
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/connection.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "308e827f5fa2eec4a3611b13dcd104f08533aaf0541b8bbc1fae4f5027b69ee5",
+        "sha256_in_prefix": "308e827f5fa2eec4a3611b13dcd104f08533aaf0541b8bbc1fae4f5027b69ee5",
+        "size_in_bytes": 47978
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/context.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1b78931d343d8528ce77e3d34758a03ecd239a5471d23f3052607076ccf1edf2",
+        "sha256_in_prefix": "1b78931d343d8528ce77e3d34758a03ecd239a5471d23f3052607076ccf1edf2",
+        "size_in_bytes": 17022
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/forkserver.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "f6d67623101ae74bc0203e1e6fa81871a11f96205d9e0419faa0da83a37b469e",
+        "sha256_in_prefix": "f6d67623101ae74bc0203e1e6fa81871a11f96205d9e0419faa0da83a37b469e",
+        "size_in_bytes": 15175
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/heap.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "7d5fc1e6973d113f9e2bc66d8986f7a5ef6bfff06a088b3cee403929df11a052",
+        "sha256_in_prefix": "7d5fc1e6973d113f9e2bc66d8986f7a5ef6bfff06a088b3cee403929df11a052",
+        "size_in_bytes": 13860
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/managers.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "97828cf4b02a6fb43f9df8894c4164027311d283b7dcb38b3c6c8721a9973e0b",
+        "sha256_in_prefix": "97828cf4b02a6fb43f9df8894c4164027311d283b7dcb38b3c6c8721a9973e0b",
+        "size_in_bytes": 68099
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/pool.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e993d688b6271c418beb5b635ddd4e07dfa7b7ed25aea38fe33d4aca12d4356",
+        "sha256_in_prefix": "1e993d688b6271c418beb5b635ddd4e07dfa7b7ed25aea38fe33d4aca12d4356",
+        "size_in_bytes": 44032
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/popen_fork.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "b86da6599e375f7054ab65be1c5f39446287aa50b706742f6ed51b0980bd8fc5",
+        "sha256_in_prefix": "b86da6599e375f7054ab65be1c5f39446287aa50b706742f6ed51b0980bd8fc5",
+        "size_in_bytes": 4096
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/popen_forkserver.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "7cdd66a22da6d6246a13a6313147355a4a342f88b620a7d476ccb2820309ab25",
+        "sha256_in_prefix": "7cdd66a22da6d6246a13a6313147355a4a342f88b620a7d476ccb2820309ab25",
+        "size_in_bytes": 3956
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/popen_spawn_posix.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "c58ee06f23d769a39402fff64419b560b7abd3a3529933e8b7e067e27378b7ba",
+        "sha256_in_prefix": "c58ee06f23d769a39402fff64419b560b7abd3a3529933e8b7e067e27378b7ba",
+        "size_in_bytes": 3940
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/popen_spawn_win32.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "ea18e3e511e55fb52e9dfca4202d397c1c7df0d5a8862ef327ef867b4323e4db",
+        "sha256_in_prefix": "ea18e3e511e55fb52e9dfca4202d397c1c7df0d5a8862ef327ef867b4323e4db",
+        "size_in_bytes": 6006
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/process.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "89748082084eaf5f117b310b85d355a1cd9afd37d7dba592268c5ba8bf0b3c5d",
+        "sha256_in_prefix": "89748082084eaf5f117b310b85d355a1cd9afd37d7dba592268c5ba8bf0b3c5d",
+        "size_in_bytes": 17734
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/queues.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "32d61d54b549f6d948e8462130f6425274d72d5c1d642b7256be20c43b43633f",
+        "sha256_in_prefix": "32d61d54b549f6d948e8462130f6425274d72d5c1d642b7256be20c43b43633f",
+        "size_in_bytes": 18260
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/reduction.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1f2ff1274a643ba881f18ae30077704e77bfe245c7beb92a05d086f9f1c483f0",
+        "sha256_in_prefix": "1f2ff1274a643ba881f18ae30077704e77bfe245c7beb92a05d086f9f1c483f0",
+        "size_in_bytes": 14064
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/resource_sharer.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "978670dc376b9f940254bcebaed872312ba2fa5f3251cc459da0ce657bee21f1",
+        "sha256_in_prefix": "978670dc376b9f940254bcebaed872312ba2fa5f3251cc459da0ce657bee21f1",
+        "size_in_bytes": 8879
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/resource_tracker.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "e8c6d11743773d5b05e8c94c6090ae67e9827e594c80d4ba796a49b1547ed7a6",
+        "sha256_in_prefix": "e8c6d11743773d5b05e8c94c6090ae67e9827e594c80d4ba796a49b1547ed7a6",
+        "size_in_bytes": 10175
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/shared_memory.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "9bd8a3fea058b6905c9e08dc89abb4aee7b18d8703dc7fe177a16faa56368680",
+        "sha256_in_prefix": "9bd8a3fea058b6905c9e08dc89abb4aee7b18d8703dc7fe177a16faa56368680",
+        "size_in_bytes": 23555
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/sharedctypes.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1d5775eefd4b0882fc42cabca44026ab3230a12aa954afa783599cd1a346b6df",
+        "sha256_in_prefix": "1d5775eefd4b0882fc42cabca44026ab3230a12aa954afa783599cd1a346b6df",
+        "size_in_bytes": 10694
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/spawn.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "aa1f4b225d23eb13b922c19363838a6d0bb0126b6202f8f7a4e3d0b8100e6fa7",
+        "sha256_in_prefix": "aa1f4b225d23eb13b922c19363838a6d0bb0126b6202f8f7a4e3d0b8100e6fa7",
+        "size_in_bytes": 11511
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/synchronize.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "7eeacf5e777d4c83355ebb36a02d8dc4299bac5a6f80ae0f293786945e14b218",
+        "sha256_in_prefix": "7eeacf5e777d4c83355ebb36a02d8dc4299bac5a6f80ae0f293786945e14b218",
+        "size_in_bytes": 20765
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/__pycache__/util.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "6a85ff1444fef2a5457bf2eaed715e6205e04cf6d712b47343f6e0b7ec680a07",
+        "sha256_in_prefix": "6a85ff1444fef2a5457bf2eaed715e6205e04cf6d712b47343f6e0b7ec680a07",
+        "size_in_bytes": 18351
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/connection.py",
+        "path_type": "hardlink",
+        "sha256": "15ab5ed8cc9847f2ac39698336dc7d2aaaebdf939bd0b6812b8198f89cbfa30c",
+        "sha256_in_prefix": "15ab5ed8cc9847f2ac39698336dc7d2aaaebdf939bd0b6812b8198f89cbfa30c",
+        "size_in_bytes": 40798
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/context.py",
+        "path_type": "hardlink",
+        "sha256": "c6aba77ea3a9daf450aabc3e785ab7ab88dfc1adc6753acbe0c87533802fb602",
+        "sha256_in_prefix": "c6aba77ea3a9daf450aabc3e785ab7ab88dfc1adc6753acbe0c87533802fb602",
+        "size_in_bytes": 11686
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/dummy/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9127a40ea0ff342cb414383b5e7c594a05be2dd835fe246bd3bb0dc036a32a90",
+        "sha256_in_prefix": "9127a40ea0ff342cb414383b5e7c594a05be2dd835fe246bd3bb0dc036a32a90",
+        "size_in_bytes": 3061
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/dummy/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "9722a902bea3009d9c9488e621965e37ab21224d88d35b1b66dbea496105181d",
+        "sha256_in_prefix": "9722a902bea3009d9c9488e621965e37ab21224d88d35b1b66dbea496105181d",
+        "size_in_bytes": 5599
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/dummy/__pycache__/connection.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "9157c835a6d3612360fd7aaff0a75505367a154b92287523c01b1e6a52474cf6",
+        "sha256_in_prefix": "9157c835a6d3612360fd7aaff0a75505367a154b92287523c01b1e6a52474cf6",
+        "size_in_bytes": 3490
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/dummy/connection.py",
+        "path_type": "hardlink",
+        "sha256": "d63dd1979fde9c133efe430ee870e6ba6de43c0a0513866ce3ce475791fe57ab",
+        "sha256_in_prefix": "d63dd1979fde9c133efe430ee870e6ba6de43c0a0513866ce3ce475791fe57ab",
+        "size_in_bytes": 1598
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/forkserver.py",
+        "path_type": "hardlink",
+        "sha256": "86296d29f2c8983609c8071eccd020303690ce70762ed616830aded10ae82d18",
+        "sha256_in_prefix": "86296d29f2c8983609c8071eccd020303690ce70762ed616830aded10ae82d18",
+        "size_in_bytes": 12138
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/heap.py",
+        "path_type": "hardlink",
+        "sha256": "f6bb79bb99b9ae484935f0d68822e9603a1622dd0b6c4966c79db232a93ba614",
+        "sha256_in_prefix": "f6bb79bb99b9ae484935f0d68822e9603a1622dd0b6c4966c79db232a93ba614",
+        "size_in_bytes": 11626
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/managers.py",
+        "path_type": "hardlink",
+        "sha256": "c330f88e0eba538d64c16b2a82ea0364dd33f892856eb9f49682b86ff7d4dc60",
+        "sha256_in_prefix": "c330f88e0eba538d64c16b2a82ea0364dd33f892856eb9f49682b86ff7d4dc60",
+        "size_in_bytes": 47675
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/pool.py",
+        "path_type": "hardlink",
+        "sha256": "418cd41ea5c341e66c6979a38070f6f552cbbdf0539073022b6d15c67e53f480",
+        "sha256_in_prefix": "418cd41ea5c341e66c6979a38070f6f552cbbdf0539073022b6d15c67e53f480",
+        "size_in_bytes": 32760
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/popen_fork.py",
+        "path_type": "hardlink",
+        "sha256": "36fab9bd521ddb851f90e4315e1c596dc5eea3c77a60c738d3dc915c06a64ddd",
+        "sha256_in_prefix": "36fab9bd521ddb851f90e4315e1c596dc5eea3c77a60c738d3dc915c06a64ddd",
+        "size_in_bytes": 2374
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/popen_forkserver.py",
+        "path_type": "hardlink",
+        "sha256": "4ab11b57c5afd14bbf51e824696f9c6b25d17634c65ebe7ad18cb2f74a63fb21",
+        "sha256_in_prefix": "4ab11b57c5afd14bbf51e824696f9c6b25d17634c65ebe7ad18cb2f74a63fb21",
+        "size_in_bytes": 2227
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/popen_spawn_posix.py",
+        "path_type": "hardlink",
+        "sha256": "97b5d25aa479516894489877e6a7921252ee35f51e118c2f1f91f32919e7caa8",
+        "sha256_in_prefix": "97b5d25aa479516894489877e6a7921252ee35f51e118c2f1f91f32919e7caa8",
+        "size_in_bytes": 2029
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/popen_spawn_win32.py",
+        "path_type": "hardlink",
+        "sha256": "ba4202e8a5665b9eab49cd5e282d1e3b98d4b717790d6a50534e32bdff9ce16b",
+        "sha256_in_prefix": "ba4202e8a5665b9eab49cd5e282d1e3b98d4b717790d6a50534e32bdff9ce16b",
+        "size_in_bytes": 4021
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/process.py",
+        "path_type": "hardlink",
+        "sha256": "583de794e6a3469bed5eec35f09e2bedf50a1ae98ffa1ee8576d5baa14228449",
+        "sha256_in_prefix": "583de794e6a3469bed5eec35f09e2bedf50a1ae98ffa1ee8576d5baa14228449",
+        "size_in_bytes": 12133
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/queues.py",
+        "path_type": "hardlink",
+        "sha256": "6bcd5455d42d817e423626400ebc008af19ed9a6a1b3356be4440c1d346fd0b2",
+        "sha256_in_prefix": "6bcd5455d42d817e423626400ebc008af19ed9a6a1b3356be4440c1d346fd0b2",
+        "size_in_bytes": 12196
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/reduction.py",
+        "path_type": "hardlink",
+        "sha256": "35043a29b0e19ae0326837966886ab4d94289063e170575ad69a0d9cf9b9b8d7",
+        "sha256_in_prefix": "35043a29b0e19ae0326837966886ab4d94289063e170575ad69a0d9cf9b9b8d7",
+        "size_in_bytes": 9637
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/resource_sharer.py",
+        "path_type": "hardlink",
+        "sha256": "9c40292e1310a9df0aba77da34a9779fcbdd7a20863f12ab48bd496b49cd0049",
+        "sha256_in_prefix": "9c40292e1310a9df0aba77da34a9779fcbdd7a20863f12ab48bd496b49cd0049",
+        "size_in_bytes": 5132
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/resource_tracker.py",
+        "path_type": "hardlink",
+        "sha256": "fc3da25f821645eddd3b02e82e37c29d735b0c0338a51cc0f2a10c4dc45fbadc",
+        "sha256_in_prefix": "fc3da25f821645eddd3b02e82e37c29d735b0c0338a51cc0f2a10c4dc45fbadc",
+        "size_in_bytes": 9056
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/shared_memory.py",
+        "path_type": "hardlink",
+        "sha256": "51301e70710220e1c494ff5383ac94442a38a4a6622f2eb94e40128c45de1aeb",
+        "sha256_in_prefix": "51301e70710220e1c494ff5383ac94442a38a4a6622f2eb94e40128c45de1aeb",
+        "size_in_bytes": 18458
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/sharedctypes.py",
+        "path_type": "hardlink",
+        "sha256": "77ef522912474652490b7df523112858e51721e63dcf109b8567a35ce9b31b0d",
+        "sha256_in_prefix": "77ef522912474652490b7df523112858e51721e63dcf109b8567a35ce9b31b0d",
+        "size_in_bytes": 6306
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/spawn.py",
+        "path_type": "hardlink",
+        "sha256": "b6bca0e628a0f6d083b5de64fc7caf7a774f7ea2247607ad8e69e73428be6ba7",
+        "sha256_in_prefix": "b6bca0e628a0f6d083b5de64fc7caf7a774f7ea2247607ad8e69e73428be6ba7",
+        "size_in_bytes": 9485
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/synchronize.py",
+        "path_type": "hardlink",
+        "sha256": "01b632b0c9ad0ab4620bae5cc1b8c5c63ce3b8726b5029d08f649459ddee8e43",
+        "sha256_in_prefix": "01b632b0c9ad0ab4620bae5cc1b8c5c63ce3b8726b5029d08f649459ddee8e43",
+        "size_in_bytes": 11993
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "14902c26844e82ba7c2e529d7dad72d4266e2c14fac95dd8a278c8ecbdecc59c",
+        "sha256_in_prefix": "14902c26844e82ba7c2e529d7dad72d4266e2c14fac95dd8a278c8ecbdecc59c",
+        "size_in_bytes": 206596
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "245a3466859cabcbf8b7c1e14adcb65d93378b9e38497735e22618c3634decc0",
+        "sha256_in_prefix": "245a3466859cabcbf8b7c1e14adcb65d93378b9e38497735e22618c3634decc0",
+        "size_in_bytes": 912
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "32d6d45b83e427ee18f023655b6e2057df508676ae1b4c9954be555fca57d68c",
+        "sha256_in_prefix": "32d6d45b83e427ee18f023655b6e2057df508676ae1b4c9954be555fca57d68c",
+        "size_in_bytes": 344305
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/__main__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f5ff6030d890fbaf9ee483818bdef0129e34e944314abb1d16f429823633240",
+        "sha256_in_prefix": "5f5ff6030d890fbaf9ee483818bdef0129e34e944314abb1d16f429823633240",
+        "size_in_bytes": 1424
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/mp_fork_bomb.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "86a615b3a2de6c49c6d35123d0401ef9fe018a282bfbfb0ed0ab2657611cc1f9",
+        "sha256_in_prefix": "86a615b3a2de6c49c6d35123d0401ef9fe018a282bfbfb0ed0ab2657611cc1f9",
+        "size_in_bytes": 829
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/mp_preload.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "6dd24e108593cf054d2c1c6929ac0f1ad44436d3dd66dc1482a562a080945bf2",
+        "sha256_in_prefix": "6dd24e108593cf054d2c1c6929ac0f1ad44436d3dd66dc1482a562a080945bf2",
+        "size_in_bytes": 825
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_fork.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "d076c98644edeb6efa3da46dbe057fb80b605736768580af306c45a2d9b90271",
+        "sha256_in_prefix": "d076c98644edeb6efa3da46dbe057fb80b605736768580af306c45a2d9b90271",
+        "size_in_bytes": 884
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_forkserver.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "bc95426d6544bb686518801e51c8fbcfcb80881b9d10007853769c7b48bd6ba8",
+        "sha256_in_prefix": "bc95426d6544bb686518801e51c8fbcfcb80881b9d10007853769c7b48bd6ba8",
+        "size_in_bytes": 759
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_main_handling.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "a986d7de75d0be69e209b7bb599d7c4bbc91eb38b4823997c178bf7587faa713",
+        "sha256_in_prefix": "a986d7de75d0be69e209b7bb599d7c4bbc91eb38b4823997c178bf7587faa713",
+        "size_in_bytes": 15397
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/__pycache__/test_multiprocessing_spawn.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "de1c0bb6b86956c001bf1ce00828ea90fef4da1b33d78d12f7af13349cac8370",
+        "sha256_in_prefix": "de1c0bb6b86956c001bf1ce00828ea90fef4da1b33d78d12f7af13349cac8370",
+        "size_in_bytes": 578
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/mp_fork_bomb.py",
+        "path_type": "hardlink",
+        "sha256": "e800ce1338756971d9db568e1a804f84a720079b23d791bdb5056049ce86ae56",
+        "sha256_in_prefix": "e800ce1338756971d9db568e1a804f84a720079b23d791bdb5056049ce86ae56",
+        "size_in_bytes": 448
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/mp_preload.py",
+        "path_type": "hardlink",
+        "sha256": "d7e5af2c531a3e81febd96e951a26fbd91c5c53a40f6d82672ddaf6e5432f7d3",
+        "sha256_in_prefix": "d7e5af2c531a3e81febd96e951a26fbd91c5c53a40f6d82672ddaf6e5432f7d3",
+        "size_in_bytes": 365
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/test_multiprocessing_fork.py",
+        "path_type": "hardlink",
+        "sha256": "b9ed5240b245c66d6873fdc5da047f591b6ddfd8e16a3d25fc7b7a635301985a",
+        "sha256_in_prefix": "b9ed5240b245c66d6873fdc5da047f591b6ddfd8e16a3d25fc7b7a635301985a",
+        "size_in_bytes": 476
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/test_multiprocessing_forkserver.py",
+        "path_type": "hardlink",
+        "sha256": "545954b9923ad20c916cdc5f1d60e5826cb7ce6f9d3d395d2d6b8a419f0a39bb",
+        "sha256_in_prefix": "545954b9923ad20c916cdc5f1d60e5826cb7ce6f9d3d395d2d6b8a419f0a39bb",
+        "size_in_bytes": 391
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/test_multiprocessing_main_handling.py",
+        "path_type": "hardlink",
+        "sha256": "9ad98dd0afaca6a64271954d2dffc7ae13f5f3afa49e963a79aa05a272f55385",
+        "sha256_in_prefix": "9ad98dd0afaca6a64271954d2dffc7ae13f5f3afa49e963a79aa05a272f55385",
+        "size_in_bytes": 12018
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/tests/test_multiprocessing_spawn.py",
+        "path_type": "hardlink",
+        "sha256": "d94022b095f9f066426d8b8315acbfc7ded1f5a921cf38c803856e514cc84ce6",
+        "sha256_in_prefix": "d94022b095f9f066426d8b8315acbfc7ded1f5a921cf38c803856e514cc84ce6",
+        "size_in_bytes": 276
+      },
+      {
+        "_path": "Lib/site-packages/multiprocess/util.py",
+        "path_type": "hardlink",
+        "sha256": "cd4192dacd4fc90492f74bcb72d2d10bb4337a05b9e9baff24390b47ba430054",
+        "sha256_in_prefix": "cd4192dacd4fc90492f74bcb72d2d10bb4337a05b9e9baff24390b47ba430054",
+        "size_in_bytes": 14060
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "23b233313fde88ef76dc09d0884c166b02b0387c87adedf0c6eb3b683257df0e",
+  "size": 331126,
+  "subdir": "win-64",
+  "timestamp": 1699503229000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/multiprocess-0.70.15-py312haa95532_0.conda",
+  "version": "0.70.15"
+}

@@ -1,0 +1,540 @@
+{
+  "build": "py312h482ea96_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "huggingface_hub >=0.16.4,<1.0",
+    "python >=3.12,<3.13.0a0",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\tokenizers-0.21.0-py312h482ea96_0",
+  "files": [
+    "Lib/site-packages/tokenizers-0.21.0.dist-info/INSTALLER",
+    "Lib/site-packages/tokenizers-0.21.0.dist-info/METADATA",
+    "Lib/site-packages/tokenizers-0.21.0.dist-info/RECORD",
+    "Lib/site-packages/tokenizers-0.21.0.dist-info/REQUESTED",
+    "Lib/site-packages/tokenizers-0.21.0.dist-info/WHEEL",
+    "Lib/site-packages/tokenizers-0.21.0.dist-info/direct_url.json",
+    "Lib/site-packages/tokenizers/__init__.py",
+    "Lib/site-packages/tokenizers/__init__.pyi",
+    "Lib/site-packages/tokenizers/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/decoders/__init__.py",
+    "Lib/site-packages/tokenizers/decoders/__init__.pyi",
+    "Lib/site-packages/tokenizers/decoders/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/decoders/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__init__.py",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/base_tokenizer.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/base_tokenizer.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/bert_wordpiece.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/bert_wordpiece.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/byte_level_bpe.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/byte_level_bpe.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/char_level_bpe.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/char_level_bpe.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_bpe.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_bpe.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_unigram.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_unigram.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/implementations/base_tokenizer.py",
+    "Lib/site-packages/tokenizers/implementations/bert_wordpiece.py",
+    "Lib/site-packages/tokenizers/implementations/byte_level_bpe.py",
+    "Lib/site-packages/tokenizers/implementations/char_level_bpe.py",
+    "Lib/site-packages/tokenizers/implementations/sentencepiece_bpe.py",
+    "Lib/site-packages/tokenizers/implementations/sentencepiece_unigram.py",
+    "Lib/site-packages/tokenizers/models/__init__.py",
+    "Lib/site-packages/tokenizers/models/__init__.pyi",
+    "Lib/site-packages/tokenizers/models/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/models/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/normalizers/__init__.py",
+    "Lib/site-packages/tokenizers/normalizers/__init__.pyi",
+    "Lib/site-packages/tokenizers/normalizers/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/normalizers/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/pre_tokenizers/__init__.py",
+    "Lib/site-packages/tokenizers/pre_tokenizers/__init__.pyi",
+    "Lib/site-packages/tokenizers/pre_tokenizers/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/pre_tokenizers/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/processors/__init__.py",
+    "Lib/site-packages/tokenizers/processors/__init__.pyi",
+    "Lib/site-packages/tokenizers/processors/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/processors/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/tokenizers.pyd",
+    "Lib/site-packages/tokenizers/tools/__init__.py",
+    "Lib/site-packages/tokenizers/tools/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/tools/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/tools/__pycache__/visualizer.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/tools/__pycache__/visualizer.cpython-313.pyc",
+    "Lib/site-packages/tokenizers/tools/visualizer-styles.css",
+    "Lib/site-packages/tokenizers/tools/visualizer.py",
+    "Lib/site-packages/tokenizers/trainers/__init__.py",
+    "Lib/site-packages/tokenizers/trainers/__init__.pyi",
+    "Lib/site-packages/tokenizers/trainers/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/tokenizers/trainers/__pycache__/__init__.cpython-313.pyc"
+  ],
+  "fn": "tokenizers-0.21.0-py312h482ea96_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\tokenizers-0.21.0-py312h482ea96_0",
+    "type": 1
+  },
+  "md5": "6b670a9b3f077454516f1f4519a7fb3d",
+  "name": "tokenizers",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\tokenizers-0.21.0-py312h482ea96_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/tokenizers-0.21.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers-0.21.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e53e95d85012cde80aa19fef0610181b691527b87c5d2461cb73ace4b7b2fd33",
+        "sha256_in_prefix": "e53e95d85012cde80aa19fef0610181b691527b87c5d2461cb73ace4b7b2fd33",
+        "size_in_bytes": 6719
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers-0.21.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "944dbafffd1039299d5772eb4495fc17beff45f063e07446b78fee41d3a887bf",
+        "sha256_in_prefix": "944dbafffd1039299d5772eb4495fc17beff45f063e07446b78fee41d3a887bf",
+        "size_in_bytes": 3880
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers-0.21.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers-0.21.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "c674a5652d52db1029dd432cbe6e952ddef61cbbe8cfd76a3d731d967b6862f4",
+        "sha256_in_prefix": "c674a5652d52db1029dd432cbe6e952ddef61cbbe8cfd76a3d731d967b6862f4",
+        "size_in_bytes": 94
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers-0.21.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "69980dcf2e14b64eced9fc7769fc42a0a62d05fcc6f6063725d6c13cd7efccad",
+        "sha256_in_prefix": "69980dcf2e14b64eced9fc7769fc42a0a62d05fcc6f6063725d6c13cd7efccad",
+        "size_in_bytes": 90
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84",
+        "sha256_in_prefix": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84",
+        "size_in_bytes": 2615
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "8f0df85995da62ef0d041276fdcca97cea8963123b09728fce5bde8ac5f0e174",
+        "sha256_in_prefix": "8f0df85995da62ef0d041276fdcca97cea8963123b09728fce5bde8ac5f0e174",
+        "size_in_bytes": 40182
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "b6ab5219b98a7a73bfbac10b1f8649982e7bc105027da51eb63a2e1302a87164",
+        "sha256_in_prefix": "b6ab5219b98a7a73bfbac10b1f8649982e7bc105027da51eb63a2e1302a87164",
+        "size_in_bytes": 2127
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e7816fe2ce33b1d8009f83a3534f4e38e0659b70211daa05e1cfa414d51dcf62",
+        "sha256_in_prefix": "e7816fe2ce33b1d8009f83a3534f4e38e0659b70211daa05e1cfa414d51dcf62",
+        "size_in_bytes": 2183
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/decoders/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "85fc0ce821540ef94c1862f8fb1b1a698cfcd4af4fe6b408e592f950758af18e",
+        "sha256_in_prefix": "85fc0ce821540ef94c1862f8fb1b1a698cfcd4af4fe6b408e592f950758af18e",
+        "size_in_bytes": 372
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/decoders/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "53475f3d5c681a96fe46634acd931979b7b47cadab89131bc5087dc893078d81",
+        "sha256_in_prefix": "53475f3d5c681a96fe46634acd931979b7b47cadab89131bc5087dc893078d81",
+        "size_in_bytes": 7378
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/decoders/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "445a1f49c4ff8ebe5dae9cce081da530332ffdcfa7d810f76b0500cf85a1ed44",
+        "sha256_in_prefix": "445a1f49c4ff8ebe5dae9cce081da530332ffdcfa7d810f76b0500cf85a1ed44",
+        "size_in_bytes": 775
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/decoders/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d55e9b81bbef85b7e2a2d7a828847931fda56ab3bd7412fe8f29d2c5769e3964",
+        "sha256_in_prefix": "d55e9b81bbef85b7e2a2d7a828847931fda56ab3bd7412fe8f29d2c5769e3964",
+        "size_in_bytes": 717
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "57302ca65688a3bae5e0014ef0c8aeee283b31f663be89f055b959c34d7347a3",
+        "sha256_in_prefix": "57302ca65688a3bae5e0014ef0c8aeee283b31f663be89f055b959c34d7347a3",
+        "size_in_bytes": 310
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "475850655af6001bec2869c2b9f3df655860831ac2221986d337f3c62a3f42ff",
+        "sha256_in_prefix": "475850655af6001bec2869c2b9f3df655860831ac2221986d337f3c62a3f42ff",
+        "size_in_bytes": 589
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a2f2227b6b62cb58a34e70da38154d89528ec9befa461eac4788e5f61e9f997",
+        "sha256_in_prefix": "4a2f2227b6b62cb58a34e70da38154d89528ec9befa461eac4788e5f61e9f997",
+        "size_in_bytes": 531
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/base_tokenizer.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba9fa15a32e77849cadb790e73bed94e9d7aafbc6ba6765a84a059768387b088",
+        "sha256_in_prefix": "ba9fa15a32e77849cadb790e73bed94e9d7aafbc6ba6765a84a059768387b088",
+        "size_in_bytes": 19359
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/base_tokenizer.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e4b06d7673e776cab4943d835bd0cc21a9eb4b1b41d853258b5df48539c0c24",
+        "sha256_in_prefix": "9e4b06d7673e776cab4943d835bd0cc21a9eb4b1b41d853258b5df48539c0c24",
+        "size_in_bytes": 17926
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/bert_wordpiece.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "960fbbbcb8574eb7ef2465e0a6d310603d4e32adf4390b26b9d2eef0b7d38ddd",
+        "sha256_in_prefix": "960fbbbcb8574eb7ef2465e0a6d310603d4e32adf4390b26b9d2eef0b7d38ddd",
+        "size_in_bytes": 5821
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/bert_wordpiece.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "3413dfd114ccf3b90b5bb82a55fef7dd133c3540b8d05e74961ccc343fffca72",
+        "sha256_in_prefix": "3413dfd114ccf3b90b5bb82a55fef7dd133c3540b8d05e74961ccc343fffca72",
+        "size_in_bytes": 5831
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/byte_level_bpe.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "d1b82640c9fb4c352a58cd56be0d8fd47fcab9efdfe328933d77851465d577f0",
+        "sha256_in_prefix": "d1b82640c9fb4c352a58cd56be0d8fd47fcab9efdfe328933d77851465d577f0",
+        "size_in_bytes": 4840
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/byte_level_bpe.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "22c67122e6e9bba531d365f4a71b500bfc7a047097bbb7552929134036cc4d4a",
+        "sha256_in_prefix": "22c67122e6e9bba531d365f4a71b500bfc7a047097bbb7552929134036cc4d4a",
+        "size_in_bytes": 4869
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/char_level_bpe.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "69609f2cbb5fa7b07782237b50a9b080447248f54319078d62536bacc713e5f0",
+        "sha256_in_prefix": "69609f2cbb5fa7b07782237b50a9b080447248f54319078d62536bacc713e5f0",
+        "size_in_bytes": 5828
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/char_level_bpe.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b4fe10db5ed725c63a19a4c032dce664678a17113b38e6b15d2672598633a6f",
+        "sha256_in_prefix": "9b4fe10db5ed725c63a19a4c032dce664678a17113b38e6b15d2672598633a6f",
+        "size_in_bytes": 5813
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_bpe.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "7752ec4422f297175f6b6733fad50d557db8a805b3c8c28bf2de98578832f29c",
+        "sha256_in_prefix": "7752ec4422f297175f6b6733fad50d557db8a805b3c8c28bf2de98578832f29c",
+        "size_in_bytes": 4519
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_bpe.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "98bee7384c03dfa2d28cea0872ffb220a7916cabdf294ad220bcf3d1e39e1f49",
+        "sha256_in_prefix": "98bee7384c03dfa2d28cea0872ffb220a7916cabdf294ad220bcf3d1e39e1f49",
+        "size_in_bytes": 4485
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_unigram.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "80b2bdeb57b464e44dfccda34e9b47a4b8e3951a35bba954cf11efdb9e2e0505",
+        "sha256_in_prefix": "80b2bdeb57b464e44dfccda34e9b47a4b8e3951a35bba954cf11efdb9e2e0505",
+        "size_in_bytes": 8683
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/__pycache__/sentencepiece_unigram.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "fd6f8d2c0273404d1a15a602900e3382eb867411ff133845da447d53d782428b",
+        "sha256_in_prefix": "fd6f8d2c0273404d1a15a602900e3382eb867411ff133845da447d53d782428b",
+        "size_in_bytes": 8389
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/base_tokenizer.py",
+        "path_type": "hardlink",
+        "sha256": "d9315984bba968988c0d8189b94366c5826ff9c9d1f1b0c799b333698a4544eb",
+        "sha256_in_prefix": "d9315984bba968988c0d8189b94366c5826ff9c9d1f1b0c799b333698a4544eb",
+        "size_in_bytes": 14206
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/bert_wordpiece.py",
+        "path_type": "hardlink",
+        "sha256": "b0a0ae9b414a3d875280914937c2c37ab541a130d14aacaa49dadc9be96f42a2",
+        "sha256_in_prefix": "b0a0ae9b414a3d875280914937c2c37ab541a130d14aacaa49dadc9be96f42a2",
+        "size_in_bytes": 5520
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/byte_level_bpe.py",
+        "path_type": "hardlink",
+        "sha256": "380fe3cb2dc44266136ba8677fe10ac0b385bb2ae8a8560e273db9cac3360549",
+        "sha256_in_prefix": "380fe3cb2dc44266136ba8677fe10ac0b385bb2ae8a8560e273db9cac3360549",
+        "size_in_bytes": 4289
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/char_level_bpe.py",
+        "path_type": "hardlink",
+        "sha256": "436644016d313101c5ed8094b66a65c1ac5b53e2743f634ae0f24633151bfbf7",
+        "sha256_in_prefix": "436644016d313101c5ed8094b66a65c1ac5b53e2743f634ae0f24633151bfbf7",
+        "size_in_bytes": 5466
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/sentencepiece_bpe.py",
+        "path_type": "hardlink",
+        "sha256": "2f0ae87e8a219d47cc13694ada5418a3240884ff3844fd022251d16a3d21c8db",
+        "sha256_in_prefix": "2f0ae87e8a219d47cc13694ada5418a3240884ff3844fd022251d16a3d21c8db",
+        "size_in_bytes": 3738
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/implementations/sentencepiece_unigram.py",
+        "path_type": "hardlink",
+        "sha256": "4988955cbf19b6a2d72a9baac27c26adfc601a8b6ef320243aeedd2f3b445c8a",
+        "sha256_in_prefix": "4988955cbf19b6a2d72a9baac27c26adfc601a8b6ef320243aeedd2f3b445c8a",
+        "size_in_bytes": 7580
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/models/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7896781d3010669c672882cdca559a4c5ab15f2f816ba38ab3058de3b7de795f",
+        "sha256_in_prefix": "7896781d3010669c672882cdca559a4c5ab15f2f816ba38ab3058de3b7de795f",
+        "size_in_bytes": 176
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/models/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "7253d3c22ca3cfb16555d12ec28ff759afd3990adb6615b44869a737295ea676",
+        "sha256_in_prefix": "7253d3c22ca3cfb16555d12ec28ff759afd3990adb6615b44869a737295ea676",
+        "size_in_bytes": 16929
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/models/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1adb111b716d6f855ab16fb5d2e055033849134f69d84ede62aaf11c1e8bd5a2",
+        "sha256_in_prefix": "1adb111b716d6f855ab16fb5d2e055033849134f69d84ede62aaf11c1e8bd5a2",
+        "size_in_bytes": 448
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/models/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "8309d52bad145de7d846b4bc0c20c0bbcff208947b5380c4ebdf16922ab856cf",
+        "sha256_in_prefix": "8309d52bad145de7d846b4bc0c20c0bbcff208947b5380c4ebdf16922ab856cf",
+        "size_in_bytes": 390
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/normalizers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ff4eb0e1ca9122dbde12021d75868b3127209123a4200308cd809eb1be400385",
+        "sha256_in_prefix": "ff4eb0e1ca9122dbde12021d75868b3127209123a4200308cd809eb1be400385",
+        "size_in_bytes": 841
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/normalizers/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "7707d5b2f83461b798a006814a62ac226a8bfadcb1883c8769a4c5b192b8699c",
+        "sha256_in_prefix": "7707d5b2f83461b798a006814a62ac226a8bfadcb1883c8769a4c5b192b8699c",
+        "size_in_bytes": 20897
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/normalizers/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "fffcd5b0754745b1f7555eee208eb0325ebd6dc23a69191ecb52f6b395ef5865",
+        "sha256_in_prefix": "fffcd5b0754745b1f7555eee208eb0325ebd6dc23a69191ecb52f6b395ef5865",
+        "size_in_bytes": 1419
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/normalizers/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "ac6dd030e75c6283d687c84af726a48dd0da23aed7cb1f2229155cb2a1787bfa",
+        "sha256_in_prefix": "ac6dd030e75c6283d687c84af726a48dd0da23aed7cb1f2229155cb2a1787bfa",
+        "size_in_bytes": 1369
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/pre_tokenizers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c1de8a61003f46c19240af87786f68a53461bf8b6d4919329e8d9d93a6b3f8f3",
+        "sha256_in_prefix": "c1de8a61003f46c19240af87786f68a53461bf8b6d4919329e8d9d93a6b3f8f3",
+        "size_in_bytes": 557
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/pre_tokenizers/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "74bb5ac4e81c05af39bd00ba6f2bdf28608e593122e1ce3621caa299f6ad92c4",
+        "sha256_in_prefix": "74bb5ac4e81c05af39bd00ba6f2bdf28608e593122e1ce3621caa299f6ad92c4",
+        "size_in_bytes": 23602
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/pre_tokenizers/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "d316f6ddc70290ffa9f14c7b56e7073a9deaa79c1b43804099040b056fe6b3ea",
+        "sha256_in_prefix": "d316f6ddc70290ffa9f14c7b56e7073a9deaa79c1b43804099040b056fe6b3ea",
+        "size_in_bytes": 831
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/pre_tokenizers/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "e41343f3e70e01428a62cecdf3d569089f2832abd3564b753fc04b238602e081",
+        "sha256_in_prefix": "e41343f3e70e01428a62cecdf3d569089f2832abd3564b753fc04b238602e081",
+        "size_in_bytes": 773
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/processors/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c4cd8310ac0ab4722e987b2ccccf00324abe0256aabc16455d680b53c48d84e6",
+        "sha256_in_prefix": "c4cd8310ac0ab4722e987b2ccccf00324abe0256aabc16455d680b53c48d84e6",
+        "size_in_bytes": 307
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/processors/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "871efaed963c4878716ff8625cf4719be7ff29ca11e170f1eef7cad9cd2547e4",
+        "sha256_in_prefix": "871efaed963c4878716ff8625cf4719be7ff29ca11e170f1eef7cad9cd2547e4",
+        "size_in_bytes": 11357
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/processors/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "f3b729ccbf28ff44d8d57c3a96cc1f8366f24f423be9359e7792308c9f62e788",
+        "sha256_in_prefix": "f3b729ccbf28ff44d8d57c3a96cc1f8366f24f423be9359e7792308c9f62e788",
+        "size_in_bytes": 547
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/processors/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "b3ae1aa27249670a9b7b820f047371e6d7dd8ec3bb0261da4b5e4e533d0ec838",
+        "sha256_in_prefix": "b3ae1aa27249670a9b7b820f047371e6d7dd8ec3bb0261da4b5e4e533d0ec838",
+        "size_in_bytes": 489
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tokenizers.pyd",
+        "path_type": "hardlink",
+        "sha256": "f3192e3243bf82524d6dfa0ffc231efb203314c8aacf4d4bf5436a41546d11f2",
+        "sha256_in_prefix": "f3192e3243bf82524d6dfa0ffc231efb203314c8aacf4d4bf5436a41546d11f2",
+        "size_in_bytes": 6653200
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c46f1c681f4e1c2f1c6c1d354b9bd8575e0767184ee9e59b2de86c6fbd29a62a",
+        "sha256_in_prefix": "c46f1c681f4e1c2f1c6c1d354b9bd8575e0767184ee9e59b2de86c6fbd29a62a",
+        "size_in_bytes": 55
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "d5072e6f02ba1391ad77f3a34e82e98a781680df6e4d1ba7a320fcf4e5f0a56c",
+        "sha256_in_prefix": "d5072e6f02ba1391ad77f3a34e82e98a781680df6e4d1ba7a320fcf4e5f0a56c",
+        "size_in_bytes": 281
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "7b619be7ac2281c74a797e49280a3fd9becf9692ded807cd62402e335cbb0d9d",
+        "sha256_in_prefix": "7b619be7ac2281c74a797e49280a3fd9becf9692ded807cd62402e335cbb0d9d",
+        "size_in_bytes": 223
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/__pycache__/visualizer.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "e29f9f0e20c69648ad19ac6408422f17188c0f7d5fe82be78be4901ac44e93f0",
+        "sha256_in_prefix": "e29f9f0e20c69648ad19ac6408422f17188c0f7d5fe82be78be4901ac44e93f0",
+        "size_in_bytes": 15721
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/__pycache__/visualizer.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "bd7f0cfb97ebb712776f8885214c04abf820e9bc6f1c47b825b87d523ff0f648",
+        "sha256_in_prefix": "bd7f0cfb97ebb712776f8885214c04abf820e9bc6f1c47b825b87d523ff0f648",
+        "size_in_bytes": 15323
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/visualizer-styles.css",
+        "path_type": "hardlink",
+        "sha256": "cc0c9dab5a06583f10125978f9ec8bf0b970d01d6cb72fe1a48137b58c4bd369",
+        "sha256_in_prefix": "cc0c9dab5a06583f10125978f9ec8bf0b970d01d6cb72fe1a48137b58c4bd369",
+        "size_in_bytes": 4850
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/tools/visualizer.py",
+        "path_type": "hardlink",
+        "sha256": "822f84d8d08fec5b86eae8e940e75a9524d7525695f3957a348f993cf4ef03fe",
+        "sha256_in_prefix": "822f84d8d08fec5b86eae8e940e75a9524d7525695f3957a348f993cf4ef03fe",
+        "size_in_bytes": 14625
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/trainers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "513bb6d8019ca7be88be95b8e712d16c95844f4e0dc4f5ba35f09bd98633d043",
+        "sha256_in_prefix": "513bb6d8019ca7be88be95b8e712d16c95844f4e0dc4f5ba35f09bd98633d043",
+        "size_in_bytes": 248
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/trainers/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "dd3c052adb3899eef341f5517124e6b576223f85f07118df018b70aa8655b684",
+        "sha256_in_prefix": "dd3c052adb3899eef341f5517124e6b576223f85f07118df018b70aa8655b684",
+        "size_in_bytes": 5382
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/trainers/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "80e99b269798b9b815eec117d84cccf428334e8814e76df2d75454f7079115f8",
+        "sha256_in_prefix": "80e99b269798b9b815eec117d84cccf428334e8814e76df2d75454f7079115f8",
+        "size_in_bytes": 490
+      },
+      {
+        "_path": "Lib/site-packages/tokenizers/trainers/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "c32c3073dec2ed666669a223972e59f643bd2269a854db94cb34d0c85a172e4e",
+        "sha256_in_prefix": "c32c3073dec2ed666669a223972e59f643bd2269a854db94cb34d0c85a172e4e",
+        "size_in_bytes": 432
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "tokenizers",
+  "sha256": "53924787e57047762c26729a6bcca3ec8e6115a4cc1b8c7209af036047d96fa9",
+  "size": 2109232,
+  "subdir": "win-64",
+  "timestamp": 1741370902000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/tokenizers-0.21.0-py312h482ea96_0.conda",
+  "version": "0.21.0"
+}

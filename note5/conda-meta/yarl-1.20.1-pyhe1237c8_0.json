@@ -1,0 +1,231 @@
+{
+  "build": "pyhe1237c8_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "idna >=2.0",
+    "multidict >=4.0",
+    "propcache >=0.2.1",
+    "python >=3.9"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\yarl-1.20.1-pyhe1237c8_0",
+  "files": [
+    "Lib/site-packages/yarl-1.20.1.dist-info/INSTALLER",
+    "Lib/site-packages/yarl-1.20.1.dist-info/METADATA",
+    "Lib/site-packages/yarl-1.20.1.dist-info/RECORD",
+    "Lib/site-packages/yarl-1.20.1.dist-info/REQUESTED",
+    "Lib/site-packages/yarl-1.20.1.dist-info/WHEEL",
+    "Lib/site-packages/yarl-1.20.1.dist-info/direct_url.json",
+    "Lib/site-packages/yarl-1.20.1.dist-info/licenses/LICENSE",
+    "Lib/site-packages/yarl-1.20.1.dist-info/licenses/NOTICE",
+    "Lib/site-packages/yarl-1.20.1.dist-info/top_level.txt",
+    "Lib/site-packages/yarl/__init__.py",
+    "Lib/site-packages/yarl/_parse.py",
+    "Lib/site-packages/yarl/_path.py",
+    "Lib/site-packages/yarl/_query.py",
+    "Lib/site-packages/yarl/_quoters.py",
+    "Lib/site-packages/yarl/_quoting.py",
+    "Lib/site-packages/yarl/_quoting_c.pyx",
+    "Lib/site-packages/yarl/_quoting_py.py",
+    "Lib/site-packages/yarl/_url.py",
+    "Lib/site-packages/yarl/py.typed",
+    "Lib/site-packages/yarl/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_parse.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_path.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_query.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_quoters.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_quoting.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_quoting_py.cpython-312.pyc",
+    "Lib/site-packages/yarl/__pycache__/_url.cpython-312.pyc"
+  ],
+  "fn": "yarl-1.20.1-pyhe1237c8_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\yarl-1.20.1-pyhe1237c8_0",
+    "type": 1
+  },
+  "md5": "433b03c6c831618dcd61fc7336b86a0b",
+  "name": "yarl",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\yarl-1.20.1-pyhe1237c8_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "2b42f2e958b0c33e8c1ed382008289aa4c10b838e3b7d2327408ad5b345062f5",
+        "sha256_in_prefix": "2b42f2e958b0c33e8c1ed382008289aa4c10b838e3b7d2327408ad5b345062f5",
+        "size_in_bytes": 73903
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d250364a694eb963174bf6ae03ff213b7e1d60292931aa23f38f40279276f11f",
+        "sha256_in_prefix": "d250364a694eb963174bf6ae03ff213b7e1d60292931aa23f38f40279276f11f",
+        "size_in_bytes": 1825
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "60e7fa584ab5cb8698637d2acdaeade36869e3379c9b0e0b0e33733a53ae1ebb",
+        "sha256_in_prefix": "60e7fa584ab5cb8698637d2acdaeade36869e3379c9b0e0b0e33733a53ae1ebb",
+        "size_in_bytes": 100
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/licenses/NOTICE",
+        "path_type": "hardlink",
+        "sha256": "56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838",
+        "sha256_in_prefix": "56d6ac6c8105c0a51304c21db060e361af9a8ea0af9a75c239c28b5d13693838",
+        "size_in_bytes": 609
+      },
+      {
+        "_path": "site-packages/yarl-1.20.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "bdfdd226e421fa4ed8b6fb14ad5fce3cead3f4aaa7d023a593b20f63286d1a44",
+        "sha256_in_prefix": "bdfdd226e421fa4ed8b6fb14ad5fce3cead3f4aaa7d023a593b20f63286d1a44",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/yarl/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1660d6f16dd58017e868bb382b493760b76fb6ee9e4d11b7f4f8dd676d0239fd",
+        "sha256_in_prefix": "1660d6f16dd58017e868bb382b493760b76fb6ee9e4d11b7f4f8dd676d0239fd",
+        "size_in_bytes": 281
+      },
+      {
+        "_path": "site-packages/yarl/_parse.py",
+        "path_type": "hardlink",
+        "sha256": "80db7ccf15451abf79b9f510a52322899f6f0ebbe0e33aba304b53ddfebff09d",
+        "sha256_in_prefix": "80db7ccf15451abf79b9f510a52322899f6f0ebbe0e33aba304b53ddfebff09d",
+        "size_in_bytes": 7185
+      },
+      {
+        "_path": "site-packages/yarl/_path.py",
+        "path_type": "hardlink",
+        "sha256": "034149532959cb39a54f46b75033816caf84cd95c2018b90401bc6f5e002f61b",
+        "sha256_in_prefix": "034149532959cb39a54f46b75033816caf84cd95c2018b90401bc6f5e002f61b",
+        "size_in_bytes": 1291
+      },
+      {
+        "_path": "site-packages/yarl/_query.py",
+        "path_type": "hardlink",
+        "sha256": "da5efa8f8ff6a90eaf9f0291c86c212390175297652869a60b8ca9dd98e37af2",
+        "sha256_in_prefix": "da5efa8f8ff6a90eaf9f0291c86c212390175297652869a60b8ca9dd98e37af2",
+        "size_in_bytes": 3883
+      },
+      {
+        "_path": "site-packages/yarl/_quoters.py",
+        "path_type": "hardlink",
+        "sha256": "cfe073b177cb9c92be6ddf87ac66a8286ae2f4bdc6a43bfabf1144b66bbeb823",
+        "sha256_in_prefix": "cfe073b177cb9c92be6ddf87ac66a8286ae2f4bdc6a43bfabf1144b66bbeb823",
+        "size_in_bytes": 1154
+      },
+      {
+        "_path": "site-packages/yarl/_quoting.py",
+        "path_type": "hardlink",
+        "sha256": "c8a22a153cc5cd62d56f4f31cb50d2c4a363170a387fea0b973c53b8ac02e7b3",
+        "sha256_in_prefix": "c8a22a153cc5cd62d56f4f31cb50d2c4a363170a387fea0b973c53b8ac02e7b3",
+        "size_in_bytes": 506
+      },
+      {
+        "_path": "site-packages/yarl/_quoting_c.pyx",
+        "path_type": "hardlink",
+        "sha256": "464fbdf3e91fd4ec174de539d1457c423624b34c00407a723d993a31caee22a9",
+        "sha256_in_prefix": "464fbdf3e91fd4ec174de539d1457c423624b34c00407a723d993a31caee22a9",
+        "size_in_bytes": 14356
+      },
+      {
+        "_path": "site-packages/yarl/_quoting_py.py",
+        "path_type": "hardlink",
+        "sha256": "a15c55b8358c0a3baf4d5881883ce160114c23e61f0c23461946df9d0a643a04",
+        "sha256_in_prefix": "a15c55b8358c0a3baf4d5881883ce160114c23e61f0c23461946df9d0a643a04",
+        "size_in_bytes": 6830
+      },
+      {
+        "_path": "site-packages/yarl/_url.py",
+        "path_type": "hardlink",
+        "sha256": "efff44840f4b6d78e62b7cec012e3e5ae3198257bb468bd52b5a501985422fc9",
+        "sha256_in_prefix": "efff44840f4b6d78e62b7cec012e3e5ae3198257bb468bd52b5a501985422fc9",
+        "size_in_bytes": 55323
+      },
+      {
+        "_path": "site-packages/yarl/py.typed",
+        "path_type": "hardlink",
+        "sha256": "6b2e4e30ee3be4f95c67f15bba7f666875bb63a3014e4d145cbe33b47c7722e8",
+        "sha256_in_prefix": "6b2e4e30ee3be4f95c67f15bba7f666875bb63a3014e4d145cbe33b47c7722e8",
+        "size_in_bytes": 14
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_parse.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_path.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_query.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_quoters.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_quoting.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_quoting_py.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/yarl/__pycache__/_url.cpython-312.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "0ab0e70a6d811b457838433b2c5889072f188408273eaa9bd11fb3f31b1854be",
+  "size": 72726,
+  "subdir": "noarch",
+  "timestamp": 1749555028000,
+  "track_features": "yarl_no_compile",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/yarl-1.20.1-pyhe1237c8_0.conda",
+  "version": "1.20.1"
+}

@@ -1,0 +1,171 @@
+{
+  "build": "py312h827c3e9_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.12,<3.13.0a0",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\regex-2024.11.6-py312h827c3e9_0",
+  "files": [
+    "Lib/site-packages/regex-2024.11.6.dist-info/INSTALLER",
+    "Lib/site-packages/regex-2024.11.6.dist-info/LICENSE.txt",
+    "Lib/site-packages/regex-2024.11.6.dist-info/METADATA",
+    "Lib/site-packages/regex-2024.11.6.dist-info/RECORD",
+    "Lib/site-packages/regex-2024.11.6.dist-info/REQUESTED",
+    "Lib/site-packages/regex-2024.11.6.dist-info/WHEEL",
+    "Lib/site-packages/regex-2024.11.6.dist-info/direct_url.json",
+    "Lib/site-packages/regex-2024.11.6.dist-info/top_level.txt",
+    "Lib/site-packages/regex/__init__.py",
+    "Lib/site-packages/regex/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/regex/__pycache__/_regex_core.cpython-312.pyc",
+    "Lib/site-packages/regex/__pycache__/regex.cpython-312.pyc",
+    "Lib/site-packages/regex/__pycache__/test_regex.cpython-312.pyc",
+    "Lib/site-packages/regex/_regex.cp312-win_amd64.pyd",
+    "Lib/site-packages/regex/_regex_core.py",
+    "Lib/site-packages/regex/regex.py",
+    "Lib/site-packages/regex/test_regex.py"
+  ],
+  "fn": "regex-2024.11.6-py312h827c3e9_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\regex-2024.11.6-py312h827c3e9_0",
+    "type": 1
+  },
+  "md5": "d37b2faf4a465555571e40e350ae4681",
+  "name": "regex",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\regex-2024.11.6-py312h827c3e9_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d",
+        "sha256_in_prefix": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d",
+        "size_in_bytes": 11584
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "ce4e01d70f31bcf5049a3591cda09f5a5d4f140d516247b7ce631ef48c1044a5",
+        "sha256_in_prefix": "ce4e01d70f31bcf5049a3591cda09f5a5d4f140d516247b7ce631ef48c1044a5",
+        "size_in_bytes": 41547
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "e7913d62c9c2be583e0dc4e39318f0f4eb58004557485d676fab15cd6caf2980",
+        "sha256_in_prefix": "e7913d62c9c2be583e0dc4e39318f0f4eb58004557485d676fab15cd6caf2980",
+        "size_in_bytes": 1267
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "def89d9c3b99f904a71c8c4b84d6c8d6020cf8a83211c307b99bafd6658f77f4",
+        "sha256_in_prefix": "def89d9c3b99f904a71c8c4b84d6c8d6020cf8a83211c307b99bafd6658f77f4",
+        "size_in_bytes": 101
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "52d3bc3cd9d1c95a00656ee7dc6c5d3c5de3022f9cc74387be777d6ba55846fe",
+        "sha256_in_prefix": "52d3bc3cd9d1c95a00656ee7dc6c5d3c5de3022f9cc74387be777d6ba55846fe",
+        "size_in_bytes": 85
+      },
+      {
+        "_path": "Lib/site-packages/regex-2024.11.6.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "6909a20cc84d4c5dba7022b8ffb0fea9a56f85bc42946d30c824e7121933601b",
+        "sha256_in_prefix": "6909a20cc84d4c5dba7022b8ffb0fea9a56f85bc42946d30c824e7121933601b",
+        "size_in_bytes": 6
+      },
+      {
+        "_path": "Lib/site-packages/regex/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f6c94d4046f848267d2e770dcdc42faa6932c5795c38017b4300308a0c568ecc",
+        "sha256_in_prefix": "f6c94d4046f848267d2e770dcdc42faa6932c5795c38017b4300308a0c568ecc",
+        "size_in_bytes": 65
+      },
+      {
+        "_path": "Lib/site-packages/regex/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e63976a38b5b30d944579d3c46ad5d8c0a4a345d8c6504e7f284362a2e6dc7a",
+        "sha256_in_prefix": "1e63976a38b5b30d944579d3c46ad5d8c0a4a345d8c6504e7f284362a2e6dc7a",
+        "size_in_bytes": 225
+      },
+      {
+        "_path": "Lib/site-packages/regex/__pycache__/_regex_core.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "daf4a7ce6b158708a547e3948c63886ae74804a8c50d73573a1a23b914c72aa7",
+        "sha256_in_prefix": "daf4a7ce6b158708a547e3948c63886ae74804a8c50d73573a1a23b914c72aa7",
+        "size_in_bytes": 196370
+      },
+      {
+        "_path": "Lib/site-packages/regex/__pycache__/regex.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "2d710a102fc14b28cead4cae0e523559c421997b78ac1ec327530399677f869e",
+        "sha256_in_prefix": "2d710a102fc14b28cead4cae0e523559c421997b78ac1ec327530399677f869e",
+        "size_in_bytes": 32580
+      },
+      {
+        "_path": "Lib/site-packages/regex/__pycache__/test_regex.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "33e44c598071cacda9b05baed48c3b2f3973e0f9bc1ccd7afef67af3d6e31659",
+        "sha256_in_prefix": "33e44c598071cacda9b05baed48c3b2f3973e0f9bc1ccd7afef67af3d6e31659",
+        "size_in_bytes": 327710
+      },
+      {
+        "_path": "Lib/site-packages/regex/_regex.cp312-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "ffd4491be17d5664e642319b2860895c6e4af9fd8b894c20285a467390c1813c",
+        "sha256_in_prefix": "ffd4491be17d5664e642319b2860895c6e4af9fd8b894c20285a467390c1813c",
+        "size_in_bytes": 731920
+      },
+      {
+        "_path": "Lib/site-packages/regex/_regex_core.py",
+        "path_type": "hardlink",
+        "sha256": "308f27cc4ee00445130c3adaa3c68e1e0eff421843cc4d3b56828597f592c423",
+        "sha256_in_prefix": "308f27cc4ee00445130c3adaa3c68e1e0eff421843cc4d3b56828597f592c423",
+        "size_in_bytes": 141028
+      },
+      {
+        "_path": "Lib/site-packages/regex/regex.py",
+        "path_type": "hardlink",
+        "sha256": "833c523cf7a0bc6535dc797ae0be5abe215ec6b91756fbb7f741531b9684116b",
+        "sha256_in_prefix": "833c523cf7a0bc6535dc797ae0be5abe215ec6b91756fbb7f741531b9684116b",
+        "size_in_bytes": 32683
+      },
+      {
+        "_path": "Lib/site-packages/regex/test_regex.py",
+        "path_type": "hardlink",
+        "sha256": "c7f15f187a5dee14f404543f8c27ad771bfb1b177388164782c4fc5f41554ce3",
+        "sha256_in_prefix": "c7f15f187a5dee14f404543f8c27ad771bfb1b177388164782c4fc5f41554ce3",
+        "size_in_bytes": 222040
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "ff0f828596d8605b474269bca78192d4d7636669d000bcedb77ffa9b763b3b32",
+  "size": 401130,
+  "subdir": "win-64",
+  "timestamp": 1736542701000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/regex-2024.11.6-py312h827c3e9_0.conda",
+  "version": "2024.11.6"
+}

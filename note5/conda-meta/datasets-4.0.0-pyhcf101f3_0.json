@@ -1,0 +1,1740 @@
+{
+  "build": "pyhcf101f3_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.10",
+    "filelock",
+    "numpy >=1.17",
+    "pyarrow >=15.0.0",
+    "dill >=0.3.0,<0.3.9",
+    "pandas",
+    "requests >=2.32.2",
+    "tqdm >=4.66.3",
+    "python-xxhash",
+    "multiprocess <0.70.17",
+    "fsspec >=2023.1.0,<=2025.3.0",
+    "huggingface_hub >=0.24.0",
+    "packaging",
+    "pyyaml >=5.1",
+    "aiohttp",
+    "python"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\datasets-4.0.0-pyhcf101f3_0",
+  "files": [
+    "Lib/site-packages/datasets/__init__.py",
+    "Lib/site-packages/datasets/arrow_dataset.py",
+    "Lib/site-packages/datasets/arrow_reader.py",
+    "Lib/site-packages/datasets/arrow_writer.py",
+    "Lib/site-packages/datasets/builder.py",
+    "Lib/site-packages/datasets/combine.py",
+    "Lib/site-packages/datasets/commands/__init__.py",
+    "Lib/site-packages/datasets/commands/datasets_cli.py",
+    "Lib/site-packages/datasets/commands/delete_from_hub.py",
+    "Lib/site-packages/datasets/commands/env.py",
+    "Lib/site-packages/datasets/commands/test.py",
+    "Lib/site-packages/datasets/config.py",
+    "Lib/site-packages/datasets/data_files.py",
+    "Lib/site-packages/datasets/dataset_dict.py",
+    "Lib/site-packages/datasets/distributed.py",
+    "Lib/site-packages/datasets/download/__init__.py",
+    "Lib/site-packages/datasets/download/download_config.py",
+    "Lib/site-packages/datasets/download/download_manager.py",
+    "Lib/site-packages/datasets/download/streaming_download_manager.py",
+    "Lib/site-packages/datasets/exceptions.py",
+    "Lib/site-packages/datasets/features/__init__.py",
+    "Lib/site-packages/datasets/features/_torchcodec.py",
+    "Lib/site-packages/datasets/features/audio.py",
+    "Lib/site-packages/datasets/features/features.py",
+    "Lib/site-packages/datasets/features/image.py",
+    "Lib/site-packages/datasets/features/pdf.py",
+    "Lib/site-packages/datasets/features/translation.py",
+    "Lib/site-packages/datasets/features/video.py",
+    "Lib/site-packages/datasets/filesystems/__init__.py",
+    "Lib/site-packages/datasets/filesystems/compression.py",
+    "Lib/site-packages/datasets/fingerprint.py",
+    "Lib/site-packages/datasets/formatting/__init__.py",
+    "Lib/site-packages/datasets/formatting/formatting.py",
+    "Lib/site-packages/datasets/formatting/jax_formatter.py",
+    "Lib/site-packages/datasets/formatting/np_formatter.py",
+    "Lib/site-packages/datasets/formatting/polars_formatter.py",
+    "Lib/site-packages/datasets/formatting/tf_formatter.py",
+    "Lib/site-packages/datasets/formatting/torch_formatter.py",
+    "Lib/site-packages/datasets/hub.py",
+    "Lib/site-packages/datasets/info.py",
+    "Lib/site-packages/datasets/inspect.py",
+    "Lib/site-packages/datasets/io/__init__.py",
+    "Lib/site-packages/datasets/io/abc.py",
+    "Lib/site-packages/datasets/io/csv.py",
+    "Lib/site-packages/datasets/io/generator.py",
+    "Lib/site-packages/datasets/io/json.py",
+    "Lib/site-packages/datasets/io/parquet.py",
+    "Lib/site-packages/datasets/io/spark.py",
+    "Lib/site-packages/datasets/io/sql.py",
+    "Lib/site-packages/datasets/io/text.py",
+    "Lib/site-packages/datasets/iterable_dataset.py",
+    "Lib/site-packages/datasets/keyhash.py",
+    "Lib/site-packages/datasets/load.py",
+    "Lib/site-packages/datasets/naming.py",
+    "Lib/site-packages/datasets/packaged_modules/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/arrow/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/arrow/arrow.py",
+    "Lib/site-packages/datasets/packaged_modules/audiofolder/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/audiofolder/audiofolder.py",
+    "Lib/site-packages/datasets/packaged_modules/cache/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/cache/cache.py",
+    "Lib/site-packages/datasets/packaged_modules/csv/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/csv/csv.py",
+    "Lib/site-packages/datasets/packaged_modules/folder_based_builder/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/folder_based_builder/folder_based_builder.py",
+    "Lib/site-packages/datasets/packaged_modules/generator/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/generator/generator.py",
+    "Lib/site-packages/datasets/packaged_modules/imagefolder/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/imagefolder/imagefolder.py",
+    "Lib/site-packages/datasets/packaged_modules/json/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/json/json.py",
+    "Lib/site-packages/datasets/packaged_modules/pandas/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/pandas/pandas.py",
+    "Lib/site-packages/datasets/packaged_modules/parquet/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/parquet/parquet.py",
+    "Lib/site-packages/datasets/packaged_modules/pdffolder/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/pdffolder/pdffolder.py",
+    "Lib/site-packages/datasets/packaged_modules/spark/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/spark/spark.py",
+    "Lib/site-packages/datasets/packaged_modules/sql/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/sql/sql.py",
+    "Lib/site-packages/datasets/packaged_modules/text/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/text/text.py",
+    "Lib/site-packages/datasets/packaged_modules/videofolder/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/videofolder/videofolder.py",
+    "Lib/site-packages/datasets/packaged_modules/webdataset/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/webdataset/_tenbin.py",
+    "Lib/site-packages/datasets/packaged_modules/webdataset/webdataset.py",
+    "Lib/site-packages/datasets/packaged_modules/xml/__init__.py",
+    "Lib/site-packages/datasets/packaged_modules/xml/xml.py",
+    "Lib/site-packages/datasets/parallel/__init__.py",
+    "Lib/site-packages/datasets/parallel/parallel.py",
+    "Lib/site-packages/datasets/search.py",
+    "Lib/site-packages/datasets/splits.py",
+    "Lib/site-packages/datasets/streaming.py",
+    "Lib/site-packages/datasets/table.py",
+    "Lib/site-packages/datasets/utils/__init__.py",
+    "Lib/site-packages/datasets/utils/_dataset_viewer.py",
+    "Lib/site-packages/datasets/utils/_dill.py",
+    "Lib/site-packages/datasets/utils/_filelock.py",
+    "Lib/site-packages/datasets/utils/deprecation_utils.py",
+    "Lib/site-packages/datasets/utils/doc_utils.py",
+    "Lib/site-packages/datasets/utils/experimental.py",
+    "Lib/site-packages/datasets/utils/extract.py",
+    "Lib/site-packages/datasets/utils/file_utils.py",
+    "Lib/site-packages/datasets/utils/filelock.py",
+    "Lib/site-packages/datasets/utils/hub.py",
+    "Lib/site-packages/datasets/utils/info_utils.py",
+    "Lib/site-packages/datasets/utils/logging.py",
+    "Lib/site-packages/datasets/utils/metadata.py",
+    "Lib/site-packages/datasets/utils/patching.py",
+    "Lib/site-packages/datasets/utils/py_utils.py",
+    "Lib/site-packages/datasets/utils/resources/__init__.py",
+    "Lib/site-packages/datasets/utils/resources/creators.json",
+    "Lib/site-packages/datasets/utils/resources/languages.json",
+    "Lib/site-packages/datasets/utils/resources/multilingualities.json",
+    "Lib/site-packages/datasets/utils/resources/readme_structure.yaml",
+    "Lib/site-packages/datasets/utils/resources/size_categories.json",
+    "Lib/site-packages/datasets/utils/sharding.py",
+    "Lib/site-packages/datasets/utils/stratify.py",
+    "Lib/site-packages/datasets/utils/tf_utils.py",
+    "Lib/site-packages/datasets/utils/tqdm.py",
+    "Lib/site-packages/datasets/utils/track.py",
+    "Lib/site-packages/datasets/utils/typing.py",
+    "Lib/site-packages/datasets/utils/version.py",
+    "Lib/site-packages/datasets-4.0.0.dist-info/INSTALLER",
+    "Lib/site-packages/datasets-4.0.0.dist-info/METADATA",
+    "Lib/site-packages/datasets-4.0.0.dist-info/RECORD",
+    "Lib/site-packages/datasets-4.0.0.dist-info/REQUESTED",
+    "Lib/site-packages/datasets-4.0.0.dist-info/WHEEL",
+    "Lib/site-packages/datasets-4.0.0.dist-info/direct_url.json",
+    "Lib/site-packages/datasets-4.0.0.dist-info/entry_points.txt",
+    "Lib/site-packages/datasets-4.0.0.dist-info/licenses/AUTHORS",
+    "Lib/site-packages/datasets-4.0.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/datasets-4.0.0.dist-info/top_level.txt",
+    "Lib/site-packages/datasets/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/arrow_dataset.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/arrow_reader.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/arrow_writer.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/builder.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/combine.cpython-312.pyc",
+    "Lib/site-packages/datasets/commands/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/commands/__pycache__/datasets_cli.cpython-312.pyc",
+    "Lib/site-packages/datasets/commands/__pycache__/delete_from_hub.cpython-312.pyc",
+    "Lib/site-packages/datasets/commands/__pycache__/env.cpython-312.pyc",
+    "Lib/site-packages/datasets/commands/__pycache__/test.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/config.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/data_files.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/dataset_dict.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/distributed.cpython-312.pyc",
+    "Lib/site-packages/datasets/download/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/download/__pycache__/download_config.cpython-312.pyc",
+    "Lib/site-packages/datasets/download/__pycache__/download_manager.cpython-312.pyc",
+    "Lib/site-packages/datasets/download/__pycache__/streaming_download_manager.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/exceptions.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/_torchcodec.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/audio.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/features.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/image.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/pdf.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/translation.cpython-312.pyc",
+    "Lib/site-packages/datasets/features/__pycache__/video.cpython-312.pyc",
+    "Lib/site-packages/datasets/filesystems/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/filesystems/__pycache__/compression.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/fingerprint.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/formatting.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/jax_formatter.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/np_formatter.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/polars_formatter.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/tf_formatter.cpython-312.pyc",
+    "Lib/site-packages/datasets/formatting/__pycache__/torch_formatter.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/hub.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/info.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/inspect.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/abc.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/csv.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/generator.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/json.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/parquet.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/spark.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/sql.cpython-312.pyc",
+    "Lib/site-packages/datasets/io/__pycache__/text.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/iterable_dataset.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/keyhash.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/load.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/naming.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/arrow/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/arrow/__pycache__/arrow.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/audiofolder/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/audiofolder/__pycache__/audiofolder.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/cache/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/cache/__pycache__/cache.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/csv/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/csv/__pycache__/csv.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/folder_based_builder/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/folder_based_builder/__pycache__/folder_based_builder.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/generator/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/generator/__pycache__/generator.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/imagefolder/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/imagefolder/__pycache__/imagefolder.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/json/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/json/__pycache__/json.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/pandas/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/pandas/__pycache__/pandas.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/parquet/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/parquet/__pycache__/parquet.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/pdffolder/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/pdffolder/__pycache__/pdffolder.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/spark/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/spark/__pycache__/spark.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/sql/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/sql/__pycache__/sql.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/text/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/text/__pycache__/text.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/videofolder/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/videofolder/__pycache__/videofolder.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/webdataset/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/webdataset/__pycache__/_tenbin.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/webdataset/__pycache__/webdataset.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/xml/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/packaged_modules/xml/__pycache__/xml.cpython-312.pyc",
+    "Lib/site-packages/datasets/parallel/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/parallel/__pycache__/parallel.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/search.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/splits.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/streaming.cpython-312.pyc",
+    "Lib/site-packages/datasets/__pycache__/table.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/_dataset_viewer.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/_dill.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/_filelock.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/deprecation_utils.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/doc_utils.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/experimental.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/extract.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/file_utils.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/filelock.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/hub.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/info_utils.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/logging.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/metadata.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/patching.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/py_utils.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/resources/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/sharding.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/stratify.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/tf_utils.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/tqdm.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/track.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/typing.cpython-312.pyc",
+    "Lib/site-packages/datasets/utils/__pycache__/version.cpython-312.pyc",
+    "Scripts/datasets-cli-script.py",
+    "Scripts/datasets-cli.exe"
+  ],
+  "fn": "datasets-4.0.0-pyhcf101f3_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\datasets-4.0.0-pyhcf101f3_0",
+    "type": 1
+  },
+  "md5": "cd5b76468a51357e189e19809e62dc15",
+  "name": "datasets",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\datasets-4.0.0-pyhcf101f3_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "60d0458179fefb614e5c88f2f43500717fa5cec5057fc2c15b3e0af1d9ee13e4",
+        "sha256_in_prefix": "60d0458179fefb614e5c88f2f43500717fa5cec5057fc2c15b3e0af1d9ee13e4",
+        "size_in_bytes": 1630
+      },
+      {
+        "_path": "site-packages/datasets/arrow_dataset.py",
+        "path_type": "hardlink",
+        "sha256": "5130082359b4be6a29c8c309b4b129e3a33122b4c4d2855db4c6f9132ae0c8b9",
+        "sha256_in_prefix": "5130082359b4be6a29c8c309b4b129e3a33122b4c4d2855db4c6f9132ae0c8b9",
+        "size_in_bytes": 310125
+      },
+      {
+        "_path": "site-packages/datasets/arrow_reader.py",
+        "path_type": "hardlink",
+        "sha256": "6f2103a47fd2c338db9d5a96d295e305a1353685c51380a6c28cfbcd307f22f0",
+        "sha256_in_prefix": "6f2103a47fd2c338db9d5a96d295e305a1353685c51380a6c28cfbcd307f22f0",
+        "size_in_bytes": 25131
+      },
+      {
+        "_path": "site-packages/datasets/arrow_writer.py",
+        "path_type": "hardlink",
+        "sha256": "2b7c5a1b93c63068580f3a775cfe1d3a96c704574ac12af8d9f731463099fbcc",
+        "sha256_in_prefix": "2b7c5a1b93c63068580f3a775cfe1d3a96c704574ac12af8d9f731463099fbcc",
+        "size_in_bytes": 30663
+      },
+      {
+        "_path": "site-packages/datasets/builder.py",
+        "path_type": "hardlink",
+        "sha256": "5021bb2ff6f0648f33a4be60382a8c644d75537179d9b901fef34c7ef2269d05",
+        "sha256_in_prefix": "5021bb2ff6f0648f33a4be60382a8c644d75537179d9b901fef34c7ef2269d05",
+        "size_in_bytes": 87686
+      },
+      {
+        "_path": "site-packages/datasets/combine.py",
+        "path_type": "hardlink",
+        "sha256": "8b294e55359178693ff71d4760510c911bc1f242e542ae84d3310775ac29dddb",
+        "sha256_in_prefix": "8b294e55359178693ff71d4760510c911bc1f242e542ae84d3310775ac29dddb",
+        "size_in_bytes": 10892
+      },
+      {
+        "_path": "site-packages/datasets/commands/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "aee8db42dc496f01e117d590aa9d830fdb5f5538210cc25d974bfa1f9e753dcb",
+        "sha256_in_prefix": "aee8db42dc496f01e117d590aa9d830fdb5f5538210cc25d974bfa1f9e753dcb",
+        "size_in_bytes": 312
+      },
+      {
+        "_path": "site-packages/datasets/commands/datasets_cli.py",
+        "path_type": "hardlink",
+        "sha256": "091cb61fad21dacc490e97dae0b6787718a97462199532f8ee91172d5ead7f04",
+        "sha256_in_prefix": "091cb61fad21dacc490e97dae0b6787718a97462199532f8ee91172d5ead7f04",
+        "size_in_bytes": 1175
+      },
+      {
+        "_path": "site-packages/datasets/commands/delete_from_hub.py",
+        "path_type": "hardlink",
+        "sha256": "a34c1da256f5af526797a17429da8a9f7bb497c551da877a2b36d1a2aad234f3",
+        "sha256_in_prefix": "a34c1da256f5af526797a17429da8a9f7bb497c551da877a2b36d1a2aad234f3",
+        "size_in_bytes": 1396
+      },
+      {
+        "_path": "site-packages/datasets/commands/env.py",
+        "path_type": "hardlink",
+        "sha256": "f2a83e8695d25d7b07bed605bc9927e6b9fd22772a3ec8e3c779d1f27a386b62",
+        "sha256_in_prefix": "f2a83e8695d25d7b07bed605bc9927e6b9fd22772a3ec8e3c779d1f27a386b62",
+        "size_in_bytes": 1239
+      },
+      {
+        "_path": "site-packages/datasets/commands/test.py",
+        "path_type": "hardlink",
+        "sha256": "2c471bb31ff3125d79ebbf62d813d716ebdf74fb0518ea20551d2b8c191fdff9",
+        "sha256_in_prefix": "2c471bb31ff3125d79ebbf62d813d716ebdf74fb0518ea20551d2b8c191fdff9",
+        "size_in_bytes": 7820
+      },
+      {
+        "_path": "site-packages/datasets/config.py",
+        "path_type": "hardlink",
+        "sha256": "43c5d6251d7a1561919e9c61af75c4e29f878b936fd77d32375ae9b99df795a8",
+        "sha256_in_prefix": "43c5d6251d7a1561919e9c61af75c4e29f878b936fd77d32375ae9b99df795a8",
+        "size_in_bytes": 10011
+      },
+      {
+        "_path": "site-packages/datasets/data_files.py",
+        "path_type": "hardlink",
+        "sha256": "b47e430b632ee613fd0a4896fead29aee1f90b1011c5cf222d7cfa58f0c7edea",
+        "sha256_in_prefix": "b47e430b632ee613fd0a4896fead29aee1f90b1011c5cf222d7cfa58f0c7edea",
+        "size_in_bytes": 31525
+      },
+      {
+        "_path": "site-packages/datasets/dataset_dict.py",
+        "path_type": "hardlink",
+        "sha256": "717d2e59e92b055d384d331ee84f693af6718cfbea457be760fe716572d4703c",
+        "sha256_in_prefix": "717d2e59e92b055d384d331ee84f693af6718cfbea457be760fe716572d4703c",
+        "size_in_bytes": 127475
+      },
+      {
+        "_path": "site-packages/datasets/distributed.py",
+        "path_type": "hardlink",
+        "sha256": "a6e957165b910a6a3af4a783a9b94fcf7d9abd2e8b0874c6c9c4bbed7808da66",
+        "sha256_in_prefix": "a6e957165b910a6a3af4a783a9b94fcf7d9abd2e8b0874c6c9c4bbed7808da66",
+        "size_in_bytes": 1562
+      },
+      {
+        "_path": "site-packages/datasets/download/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "95b14eb484c3691ecf1eb87327c55f467a5a393e8d628cd2c5470bbff1957d38",
+        "sha256_in_prefix": "95b14eb484c3691ecf1eb87327c55f467a5a393e8d628cd2c5470bbff1957d38",
+        "size_in_bytes": 281
+      },
+      {
+        "_path": "site-packages/datasets/download/download_config.py",
+        "path_type": "hardlink",
+        "sha256": "b79a80e6a832d90d502620e7a52f02ab13b45f1350d1fb40bce8e2f7dfa5f929",
+        "sha256_in_prefix": "b79a80e6a832d90d502620e7a52f02ab13b45f1350d1fb40bce8e2f7dfa5f929",
+        "size_in_bytes": 3796
+      },
+      {
+        "_path": "site-packages/datasets/download/download_manager.py",
+        "path_type": "hardlink",
+        "sha256": "e38552b92cc8309a19f9b0dadee178f788e2a3926664531e1803f3b9761103b4",
+        "sha256_in_prefix": "e38552b92cc8309a19f9b0dadee178f788e2a3926664531e1803f3b9761103b4",
+        "size_in_bytes": 12762
+      },
+      {
+        "_path": "site-packages/datasets/download/streaming_download_manager.py",
+        "path_type": "hardlink",
+        "sha256": "aaf72856c5e7006362da5cca464b5c93f0c9ac8c757d0ef179d9bcf35b34210c",
+        "sha256_in_prefix": "aaf72856c5e7006362da5cca464b5c93f0c9ac8c757d0ef179d9bcf35b34210c",
+        "size_in_bytes": 7537
+      },
+      {
+        "_path": "site-packages/datasets/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "07ddc6c0496112f9611cf53d181498f227f6ee3851c2ef3be7e80be81d822fa7",
+        "sha256_in_prefix": "07ddc6c0496112f9611cf53d181498f227f6ee3851c2ef3be7e80be81d822fa7",
+        "size_in_bytes": 4185
+      },
+      {
+        "_path": "site-packages/datasets/features/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d18a4e6c78ffeab1a17f0bc3be1ceb85d0a78682b7441c309fb6cd67d4f964cf",
+        "sha256_in_prefix": "d18a4e6c78ffeab1a17f0bc3be1ceb85d0a78682b7441c309fb6cd67d4f964cf",
+        "size_in_bytes": 547
+      },
+      {
+        "_path": "site-packages/datasets/features/_torchcodec.py",
+        "path_type": "hardlink",
+        "sha256": "5acec931895494f6bb347875660c5640dac9574735e247d860276b2e30a49a30",
+        "sha256_in_prefix": "5acec931895494f6bb347875660c5640dac9574735e247d860276b2e30a49a30",
+        "size_in_bytes": 627
+      },
+      {
+        "_path": "site-packages/datasets/features/audio.py",
+        "path_type": "hardlink",
+        "sha256": "73a279e3a78b18590de7720ffdc6d84bb6e94537e8a7841dfd4a4fad2d6bedf9",
+        "sha256_in_prefix": "73a279e3a78b18590de7720ffdc6d84bb6e94537e8a7841dfd4a4fad2d6bedf9",
+        "size_in_bytes": 13393
+      },
+      {
+        "_path": "site-packages/datasets/features/features.py",
+        "path_type": "hardlink",
+        "sha256": "fbf159d0058e9f12d4b3796fb640a869e7f5614db7e2b5fe30684f1a8e09c81f",
+        "sha256_in_prefix": "fbf159d0058e9f12d4b3796fb640a869e7f5614db7e2b5fe30684f1a8e09c81f",
+        "size_in_bytes": 93445
+      },
+      {
+        "_path": "site-packages/datasets/features/image.py",
+        "path_type": "hardlink",
+        "sha256": "1fe9118a2bed4ed1416d1abf47d8a3376116037beb9e151072caf52b9150e314",
+        "sha256_in_prefix": "1fe9118a2bed4ed1416d1abf47d8a3376116037beb9e151072caf52b9150e314",
+        "size_in_bytes": 16217
+      },
+      {
+        "_path": "site-packages/datasets/features/pdf.py",
+        "path_type": "hardlink",
+        "sha256": "ae1eaa34d26e39af5d7a46f51886b784b04cf5a7c053c8511d04e9c8a9091fcd",
+        "sha256_in_prefix": "ae1eaa34d26e39af5d7a46f51886b784b04cf5a7c053c8511d04e9c8a9091fcd",
+        "size_in_bytes": 11059
+      },
+      {
+        "_path": "site-packages/datasets/features/translation.py",
+        "path_type": "hardlink",
+        "sha256": "68825f34c5d34d02da9849382fc99f4c30ddcb3b1c6549e148f028afc46313ff",
+        "sha256_in_prefix": "68825f34c5d34d02da9849382fc99f4c30ddcb3b1c6549e148f028afc46313ff",
+        "size_in_bytes": 4490
+      },
+      {
+        "_path": "site-packages/datasets/features/video.py",
+        "path_type": "hardlink",
+        "sha256": "e37d39368682a502ec533c3cb7cf406b8f6777b4cc89016a4388dd72dda25273",
+        "sha256_in_prefix": "e37d39368682a502ec533c3cb7cf406b8f6777b4cc89016a4388dd72dda25273",
+        "size_in_bytes": 13973
+      },
+      {
+        "_path": "site-packages/datasets/filesystems/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8c10d4428b10a841485d40cb67045669380da26c0be85ab6aa260fbefc6e69ed",
+        "sha256_in_prefix": "8c10d4428b10a841485d40cb67045669380da26c0be85ab6aa260fbefc6e69ed",
+        "size_in_bytes": 1523
+      },
+      {
+        "_path": "site-packages/datasets/filesystems/compression.py",
+        "path_type": "hardlink",
+        "sha256": "d8d9ee4c6cea987e7093f566a7d9e1b90080019e9bcc1a4212bbeb1d538b4787",
+        "sha256_in_prefix": "d8d9ee4c6cea987e7093f566a7d9e1b90080019e9bcc1a4212bbeb1d538b4787",
+        "size_in_bytes": 4488
+      },
+      {
+        "_path": "site-packages/datasets/fingerprint.py",
+        "path_type": "hardlink",
+        "sha256": "f6722b20c4dcb0376f32f847e7a325fd9bf4b975d1d5d16fae8959916c44f889",
+        "sha256_in_prefix": "f6722b20c4dcb0376f32f847e7a325fd9bf4b975d1d5d16fae8959916c44f889",
+        "size_in_bytes": 20333
+      },
+      {
+        "_path": "site-packages/datasets/formatting/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "fa9335d1f4b3c383158ff2f7345584bf6b14c8187899b9ef0a47d781f4ba5882",
+        "sha256_in_prefix": "fa9335d1f4b3c383158ff2f7345584bf6b14c8187899b9ef0a47d781f4ba5882",
+        "size_in_bytes": 5412
+      },
+      {
+        "_path": "site-packages/datasets/formatting/formatting.py",
+        "path_type": "hardlink",
+        "sha256": "ac2bb8a59eeaf935eb737b632b33701c74f3b75afe89caa0fdb002aece9adfa5",
+        "sha256_in_prefix": "ac2bb8a59eeaf935eb737b632b33701c74f3b75afe89caa0fdb002aece9adfa5",
+        "size_in_bytes": 26598
+      },
+      {
+        "_path": "site-packages/datasets/formatting/jax_formatter.py",
+        "path_type": "hardlink",
+        "sha256": "bb07244de1dce4332df02baa89e0734ab7d642e86a696dd7d3be8768fc712a86",
+        "sha256_in_prefix": "bb07244de1dce4332df02baa89e0734ab7d642e86a696dd7d3be8768fc712a86",
+        "size_in_bytes": 7412
+      },
+      {
+        "_path": "site-packages/datasets/formatting/np_formatter.py",
+        "path_type": "hardlink",
+        "sha256": "826a7be899f38c2688653bdc654cec1a9fafbc88c532a5c4500acc53e262b02c",
+        "sha256_in_prefix": "826a7be899f38c2688653bdc654cec1a9fafbc88c532a5c4500acc53e262b02c",
+        "size_in_bytes": 5102
+      },
+      {
+        "_path": "site-packages/datasets/formatting/polars_formatter.py",
+        "path_type": "hardlink",
+        "sha256": "a139b8977d1280685af8e92ee360b4740f7563c7f6a227c5f5a5af8b74084c39",
+        "sha256_in_prefix": "a139b8977d1280685af8e92ee360b4740f7563c7f6a227c5f5a5af8b74084c39",
+        "size_in_bytes": 4744
+      },
+      {
+        "_path": "site-packages/datasets/formatting/tf_formatter.py",
+        "path_type": "hardlink",
+        "sha256": "ff09d14451f5439bb308af261bca807dd015c9b186ba58db1947b8ea198c4eb5",
+        "sha256_in_prefix": "ff09d14451f5439bb308af261bca807dd015c9b186ba58db1947b8ea198c4eb5",
+        "size_in_bytes": 5236
+      },
+      {
+        "_path": "site-packages/datasets/formatting/torch_formatter.py",
+        "path_type": "hardlink",
+        "sha256": "15fec2b5763ad10ee8233be935bf089d0a6393ca040290055c68f8ddecf98052",
+        "sha256_in_prefix": "15fec2b5763ad10ee8233be935bf089d0a6393ca040290055c68f8ddecf98052",
+        "size_in_bytes": 5311
+      },
+      {
+        "_path": "site-packages/datasets/hub.py",
+        "path_type": "hardlink",
+        "sha256": "eaa9c95554dd1084a16941a51eb463149c2f9c988d42ecec534d42f080fef250",
+        "sha256_in_prefix": "eaa9c95554dd1084a16941a51eb463149c2f9c988d42ecec534d42f080fef250",
+        "size_in_bytes": 4822
+      },
+      {
+        "_path": "site-packages/datasets/info.py",
+        "path_type": "hardlink",
+        "sha256": "01d341d4271639a83a49fa11d0833bfa0ad96c860d3c6fcdd66b25e5c7099eaf",
+        "sha256_in_prefix": "01d341d4271639a83a49fa11d0833bfa0ad96c860d3c6fcdd66b25e5c7099eaf",
+        "size_in_bytes": 19642
+      },
+      {
+        "_path": "site-packages/datasets/inspect.py",
+        "path_type": "hardlink",
+        "sha256": "9c2d17fbec3f45765f964861afbdbd309a0fff88bddbd8ad87d4307e86831783",
+        "sha256_in_prefix": "9c2d17fbec3f45765f964861afbdbd309a0fff88bddbd8ad87d4307e86831783",
+        "size_in_bytes": 15647
+      },
+      {
+        "_path": "site-packages/datasets/io/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/io/abc.py",
+        "path_type": "hardlink",
+        "sha256": "2f00cc5d8b3a624859bb3d4988c2b83c322a80d8efec8f311f750c5042d6db2b",
+        "sha256_in_prefix": "2f00cc5d8b3a624859bb3d4988c2b83c322a80d8efec8f311f750c5042d6db2b",
+        "size_in_bytes": 1672
+      },
+      {
+        "_path": "site-packages/datasets/io/csv.py",
+        "path_type": "hardlink",
+        "sha256": "bf8cda59e8476fd5379e36dd872ef04276fca8efdcff9f173940bd2600415702",
+        "sha256_in_prefix": "bf8cda59e8476fd5379e36dd872ef04276fca8efdcff9f173940bd2600415702",
+        "size_in_bytes": 5265
+      },
+      {
+        "_path": "site-packages/datasets/io/generator.py",
+        "path_type": "hardlink",
+        "sha256": "b0fff918da337315c8803b0f54c5bfae2a8265d227674fe2173718fd7d45f8ca",
+        "sha256_in_prefix": "b0fff918da337315c8803b0f54c5bfae2a8265d227674fe2173718fd7d45f8ca",
+        "size_in_bytes": 1909
+      },
+      {
+        "_path": "site-packages/datasets/io/json.py",
+        "path_type": "hardlink",
+        "sha256": "bd0653f6f8536ca5f9372a1be334194753575827ededb4f9ffaffc0c3e17672a",
+        "sha256_in_prefix": "bd0653f6f8536ca5f9372a1be334194753575827ededb4f9ffaffc0c3e17672a",
+        "size_in_bytes": 6697
+      },
+      {
+        "_path": "site-packages/datasets/io/parquet.py",
+        "path_type": "hardlink",
+        "sha256": "231a2d21fa4d1d7bc9805cec6d3dfe0a3075fc57ef2a962134d535024c5ef5bb",
+        "sha256_in_prefix": "231a2d21fa4d1d7bc9805cec6d3dfe0a3075fc57ef2a962134d535024c5ef5bb",
+        "size_in_bytes": 4354
+      },
+      {
+        "_path": "site-packages/datasets/io/spark.py",
+        "path_type": "hardlink",
+        "sha256": "55420e0cb1e021b88ad0223452fb6143f8143b43100ed1d4a33bf0ec37ecf052",
+        "sha256_in_prefix": "55420e0cb1e021b88ad0223452fb6143f8143b43100ed1d4a33bf0ec37ecf052",
+        "size_in_bytes": 1797
+      },
+      {
+        "_path": "site-packages/datasets/io/sql.py",
+        "path_type": "hardlink",
+        "sha256": "e198f0ee9795121873a03b73d954c214faadd93a72e33301ed3eda8dbd865536",
+        "sha256_in_prefix": "e198f0ee9795121873a03b73d954c214faadd93a72e33301ed3eda8dbd865536",
+        "size_in_bytes": 4234
+      },
+      {
+        "_path": "site-packages/datasets/io/text.py",
+        "path_type": "hardlink",
+        "sha256": "6de6c4cd7052182e34fc6cbde23f594c9ec783421fad5ff8a672141214195628",
+        "sha256_in_prefix": "6de6c4cd7052182e34fc6cbde23f594c9ec783421fad5ff8a672141214195628",
+        "size_in_bytes": 1975
+      },
+      {
+        "_path": "site-packages/datasets/iterable_dataset.py",
+        "path_type": "hardlink",
+        "sha256": "0dede4df26dd1c50e97b05a3b99b32584e562f27a807abe709e9c6f3c8d0f552",
+        "sha256_in_prefix": "0dede4df26dd1c50e97b05a3b99b32584e562f27a807abe709e9c6f3c8d0f552",
+        "size_in_bytes": 199655
+      },
+      {
+        "_path": "site-packages/datasets/keyhash.py",
+        "path_type": "hardlink",
+        "sha256": "e1baadb841c79687f6041248c9d376b3a37bfbec09839e035e0b20cdbb5b3730",
+        "sha256_in_prefix": "e1baadb841c79687f6041248c9d376b3a37bfbec09839e035e0b20cdbb5b3730",
+        "size_in_bytes": 3896
+      },
+      {
+        "_path": "site-packages/datasets/load.py",
+        "path_type": "hardlink",
+        "sha256": "0b2357d00215aaf22ca1dc0e91f7745042b8850a5136f6cea7b620c7f60ff836",
+        "sha256_in_prefix": "0b2357d00215aaf22ca1dc0e91f7745042b8850a5136f6cea7b620c7f60ff836",
+        "size_in_bytes": 66768
+      },
+      {
+        "_path": "site-packages/datasets/naming.py",
+        "path_type": "hardlink",
+        "sha256": "6aa42a606e1047c628c4924c014c95bffa10cae766e16000a6c107bdca33a4d8",
+        "sha256_in_prefix": "6aa42a606e1047c628c4924c014c95bffa10cae766e16000a6c107bdca33a4d8",
+        "size_in_bytes": 3001
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9b327a5da01913370200860dc94101adfe76c4ec1fb3da8596350d6c96e1930f",
+        "sha256_in_prefix": "9b327a5da01913370200860dc94101adfe76c4ec1fb3da8596350d6c96e1930f",
+        "size_in_bytes": 5212
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/arrow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/arrow/arrow.py",
+        "path_type": "hardlink",
+        "sha256": "96469d3577c16c9310343c3eb4ae01e18d4a251e46f89e9a027f48f631e22d66",
+        "sha256_in_prefix": "96469d3577c16c9310343c3eb4ae01e18d4a251e46f89e9a027f48f631e22d66",
+        "size_in_bytes": 3494
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/audiofolder/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/audiofolder/audiofolder.py",
+        "path_type": "hardlink",
+        "sha256": "4874b739b6dbaff28a065839f321c8526185594ac2efb26982410194ef853717",
+        "sha256_in_prefix": "4874b739b6dbaff28a065839f321c8526185594ac2efb26982410194ef853717",
+        "size_in_bytes": 1685
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/cache/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/cache/cache.py",
+        "path_type": "hardlink",
+        "sha256": "b2340304725478b53553d3d42b5efd0477e7f1d1cd036468b9d09678802ff29f",
+        "sha256_in_prefix": "b2340304725478b53553d3d42b5efd0477e7f1d1cd036468b9d09678802ff29f",
+        "size_in_bytes": 8196
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/csv/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/csv/csv.py",
+        "path_type": "hardlink",
+        "sha256": "e0b4a10acafda38618d02fa7e15dfb2f4d6edbfdaa8ad858aecc12a7558cb115",
+        "sha256_in_prefix": "e0b4a10acafda38618d02fa7e15dfb2f4d6edbfdaa8ad858aecc12a7558cb115",
+        "size_in_bytes": 8568
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/folder_based_builder/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/folder_based_builder/folder_based_builder.py",
+        "path_type": "hardlink",
+        "sha256": "af24e29aa65b87dfeb782f6c8d1d0797a5b0e806c9cbd46b5f58a307ea8f9c65",
+        "sha256_in_prefix": "af24e29aa65b87dfeb782f6c8d1d0797a5b0e806c9cbd46b5f58a307ea8f9c65",
+        "size_in_bytes": 21509
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/generator/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/generator/generator.py",
+        "path_type": "hardlink",
+        "sha256": "3a47bedba40ec8346419f988011a925c3a8e256d2c2038dba180b05921ec6dd4",
+        "sha256_in_prefix": "3a47bedba40ec8346419f988011a925c3a8e256d2c2038dba180b05921ec6dd4",
+        "size_in_bytes": 1002
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/imagefolder/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/imagefolder/imagefolder.py",
+        "path_type": "hardlink",
+        "sha256": "5293157bc4d4c9acb31ec5527ca379c225dc73de1075a98cbf16ae238a05770e",
+        "sha256_in_prefix": "5293157bc4d4c9acb31ec5527ca379c225dc73de1075a98cbf16ae238a05770e",
+        "size_in_bytes": 1956
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/json/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/json/json.py",
+        "path_type": "hardlink",
+        "sha256": "8a97fc1a278b96c1ade71d6b24aaf856225683da131cda7ce4e298c8f496d91d",
+        "sha256_in_prefix": "8a97fc1a278b96c1ade71d6b24aaf856225683da131cda7ce4e298c8f496d91d",
+        "size_in_bytes": 8698
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/pandas/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/pandas/pandas.py",
+        "path_type": "hardlink",
+        "sha256": "791d01e6218e1d9d68c337b362696fc7953fad66e59a5a42b7f3dd0b9031e7d1",
+        "sha256_in_prefix": "791d01e6218e1d9d68c337b362696fc7953fad66e59a5a42b7f3dd0b9031e7d1",
+        "size_in_bytes": 2547
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/parquet/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/parquet/parquet.py",
+        "path_type": "hardlink",
+        "sha256": "e0fd5253fe4fab1a7e9c7d899bf4fc6033287fb614fb1e9c5249453a5d7dc297",
+        "sha256_in_prefix": "e0fd5253fe4fab1a7e9c7d899bf4fc6033287fb614fb1e9c5249453a5d7dc297",
+        "size_in_bytes": 5099
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/pdffolder/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/pdffolder/pdffolder.py",
+        "path_type": "hardlink",
+        "sha256": "6cf60187df973abd82fa083f165f21f942a1b1543b5578c12f615f5bc69b8865",
+        "sha256_in_prefix": "6cf60187df973abd82fa083f165f21f942a1b1543b5578c12f615f5bc69b8865",
+        "size_in_bytes": 565
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/spark/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/spark/spark.py",
+        "path_type": "hardlink",
+        "sha256": "50abb89910779341056fe223f37797a73afb5630989ff4e88507289c5f0da5a8",
+        "sha256_in_prefix": "50abb89910779341056fe223f37797a73afb5630989ff4e88507289c5f0da5a8",
+        "size_in_bytes": 14689
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/sql/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/sql/sql.py",
+        "path_type": "hardlink",
+        "sha256": "d165a6f977e9bad936fd044256b6ca0db640a99347c4e19d5307d7fffe05e44d",
+        "sha256_in_prefix": "d165a6f977e9bad936fd044256b6ca0db640a99347c4e19d5307d7fffe05e44d",
+        "size_in_bytes": 4495
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/text/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/text/text.py",
+        "path_type": "hardlink",
+        "sha256": "54e2551e49b2e159b9de7b295bb41ba0290fc5dd52d0cd2e133ba7e6ff2bcd41",
+        "sha256_in_prefix": "54e2551e49b2e159b9de7b295bb41ba0290fc5dd52d0cd2e133ba7e6ff2bcd41",
+        "size_in_bytes": 5516
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/videofolder/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/videofolder/videofolder.py",
+        "path_type": "hardlink",
+        "sha256": "1cb4cc95d0d9dd67caf0e01b236c2cb01b8d08feae71106934ba42a095432f5d",
+        "sha256_in_prefix": "1cb4cc95d0d9dd67caf0e01b236c2cb01b8d08feae71106934ba42a095432f5d",
+        "size_in_bytes": 807
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/webdataset/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/webdataset/_tenbin.py",
+        "path_type": "hardlink",
+        "sha256": "a28bd8b204764777974a7d714822c6de84e5cb5b332833f850e891a783917489",
+        "sha256_in_prefix": "a28bd8b204764777974a7d714822c6de84e5cb5b332833f850e891a783917489",
+        "size_in_bytes": 8533
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/webdataset/webdataset.py",
+        "path_type": "hardlink",
+        "sha256": "9ea65079e62214cda773bcc41ab52605c9fb23cc4189724b6f2d9d1bd85238aa",
+        "sha256_in_prefix": "9ea65079e62214cda773bcc41ab52605c9fb23cc4189724b6f2d9d1bd85238aa",
+        "size_in_bytes": 10599
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/xml/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/packaged_modules/xml/xml.py",
+        "path_type": "hardlink",
+        "sha256": "6afd0770b4272a5e5dd723348df06a561c3d11bcea98efd1b070df6b9a64bf1e",
+        "sha256_in_prefix": "6afd0770b4272a5e5dd723348df06a561c3d11bcea98efd1b070df6b9a64bf1e",
+        "size_in_bytes": 2822
+      },
+      {
+        "_path": "site-packages/datasets/parallel/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c224452b8c7aedecf6bef9a3c0cd926fd475c8575fdfc95a49aad4f72d0189da",
+        "sha256_in_prefix": "c224452b8c7aedecf6bef9a3c0cd926fd475c8575fdfc95a49aad4f72d0189da",
+        "size_in_bytes": 76
+      },
+      {
+        "_path": "site-packages/datasets/parallel/parallel.py",
+        "path_type": "hardlink",
+        "sha256": "13ea0e43acf02ab90b14fc19fb710e72bfda00d243844f9de904eaecca7b5af0",
+        "sha256_in_prefix": "13ea0e43acf02ab90b14fc19fb710e72bfda00d243844f9de904eaecca7b5af0",
+        "size_in_bytes": 4738
+      },
+      {
+        "_path": "site-packages/datasets/search.py",
+        "path_type": "hardlink",
+        "sha256": "3f1bde0dcd61cb662ec7b1adbdab75fd07bfd03e9a20a401588e4a6d5d204ba2",
+        "sha256_in_prefix": "3f1bde0dcd61cb662ec7b1adbdab75fd07bfd03e9a20a401588e4a6d5d204ba2",
+        "size_in_bytes": 35592
+      },
+      {
+        "_path": "site-packages/datasets/splits.py",
+        "path_type": "hardlink",
+        "sha256": "cd93bdbcf9db7f37f15d01bc2d201091a8d757b4c6076904c0e5ab4313c541b2",
+        "sha256_in_prefix": "cd93bdbcf9db7f37f15d01bc2d201091a8d757b4c6076904c0e5ab4313c541b2",
+        "size_in_bytes": 23430
+      },
+      {
+        "_path": "site-packages/datasets/streaming.py",
+        "path_type": "hardlink",
+        "sha256": "ecc21a999d8d991794989ff6a7181d4a8a487fb3a1e6714501b6fb5872ee5bb1",
+        "sha256_in_prefix": "ecc21a999d8d991794989ff6a7181d4a8a487fb3a1e6714501b6fb5872ee5bb1",
+        "size_in_bytes": 5772
+      },
+      {
+        "_path": "site-packages/datasets/table.py",
+        "path_type": "hardlink",
+        "sha256": "f04a4da3a43a1cca769242884c75286f06992094df5d9e28e1ee3b7f31d78a3d",
+        "sha256_in_prefix": "f04a4da3a43a1cca769242884c75286f06992094df5d9e28e1ee3b7f31d78a3d",
+        "size_in_bytes": 93972
+      },
+      {
+        "_path": "site-packages/datasets/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3ee66d07d6136d1caf770b9b9ecc7e246747b8c03ba7423446687413fbb1605d",
+        "sha256_in_prefix": "3ee66d07d6136d1caf770b9b9ecc7e246747b8c03ba7423446687413fbb1605d",
+        "size_in_bytes": 999
+      },
+      {
+        "_path": "site-packages/datasets/utils/_dataset_viewer.py",
+        "path_type": "hardlink",
+        "sha256": "4ab135375f12e720a80b1d2b021c1a1cd0d54bdba1c63b2903ce22353e13151c",
+        "sha256_in_prefix": "4ab135375f12e720a80b1d2b021c1a1cd0d54bdba1c63b2903ce22353e13151c",
+        "size_in_bytes": 4397
+      },
+      {
+        "_path": "site-packages/datasets/utils/_dill.py",
+        "path_type": "hardlink",
+        "sha256": "83e29fb0404996d07690e89e277e6517de220055f82181563ef2d078bd7a82bf",
+        "sha256_in_prefix": "83e29fb0404996d07690e89e277e6517de220055f82181563ef2d078bd7a82bf",
+        "size_in_bytes": 17491
+      },
+      {
+        "_path": "site-packages/datasets/utils/_filelock.py",
+        "path_type": "hardlink",
+        "sha256": "8975b76f1b08af925635e9a12ad17ffaaff4cac6a39144c8b73326f0b63d2c16",
+        "sha256_in_prefix": "8975b76f1b08af925635e9a12ad17ffaaff4cac6a39144c8b73326f0b63d2c16",
+        "size_in_bytes": 2355
+      },
+      {
+        "_path": "site-packages/datasets/utils/deprecation_utils.py",
+        "path_type": "hardlink",
+        "sha256": "8531f097346cf7635f355b9d1fbd4b3295bbd2c8dbb0fe5a99e6eb2208b703e5",
+        "sha256_in_prefix": "8531f097346cf7635f355b9d1fbd4b3295bbd2c8dbb0fe5a99e6eb2208b703e5",
+        "size_in_bytes": 3452
+      },
+      {
+        "_path": "site-packages/datasets/utils/doc_utils.py",
+        "path_type": "hardlink",
+        "sha256": "1e84a6d1315a41a09819f0e0361a412785dcd96419b8e0fa753c4b77d0fcedfb",
+        "sha256_in_prefix": "1e84a6d1315a41a09819f0e0361a412785dcd96419b8e0fa753c4b77d0fcedfb",
+        "size_in_bytes": 407
+      },
+      {
+        "_path": "site-packages/datasets/utils/experimental.py",
+        "path_type": "hardlink",
+        "sha256": "2603a368463745667efb7bb4fabcbcda02c20d4a6e75f05f97e856678e92c92e",
+        "sha256_in_prefix": "2603a368463745667efb7bb4fabcbcda02c20d4a6e75f05f97e856678e92c92e",
+        "size_in_bytes": 1097
+      },
+      {
+        "_path": "site-packages/datasets/utils/extract.py",
+        "path_type": "hardlink",
+        "sha256": "90a300ba3b60e4538af753015f25a5e85147652b443e7f1690e13b266a3622ae",
+        "sha256_in_prefix": "90a300ba3b60e4538af753015f25a5e85147652b443e7f1690e13b266a3622ae",
+        "size_in_bytes": 13021
+      },
+      {
+        "_path": "site-packages/datasets/utils/file_utils.py",
+        "path_type": "hardlink",
+        "sha256": "8c0ee6d3e38aa348400658630ec630597a93e70a36455e2caecdbccc935a08a9",
+        "sha256_in_prefix": "8c0ee6d3e38aa348400658630ec630597a93e70a36455e2caecdbccc935a08a9",
+        "size_in_bytes": 53453
+      },
+      {
+        "_path": "site-packages/datasets/utils/filelock.py",
+        "path_type": "hardlink",
+        "sha256": "1fa0b97501850b354ac9e0d1458f1f6786064c4bef35df8c4e3a4bfec5986f99",
+        "sha256_in_prefix": "1fa0b97501850b354ac9e0d1458f1f6786064c4bef35df8c4e3a4bfec5986f99",
+        "size_in_bytes": 352
+      },
+      {
+        "_path": "site-packages/datasets/utils/hub.py",
+        "path_type": "hardlink",
+        "sha256": "b03f55a4910d03733dfeb58519abd469557f1acace04b10a0998dcaad45d27fb",
+        "sha256_in_prefix": "b03f55a4910d03733dfeb58519abd469557f1acace04b10a0998dcaad45d27fb",
+        "size_in_bytes": 438
+      },
+      {
+        "_path": "site-packages/datasets/utils/info_utils.py",
+        "path_type": "hardlink",
+        "sha256": "800cee6e39d06c4d184f307785fdc28a99b1e70081b4e8deddf3f08d87735411",
+        "sha256_in_prefix": "800cee6e39d06c4d184f307785fdc28a99b1e70081b4e8deddf3f08d87735411",
+        "size_in_bytes": 4330
+      },
+      {
+        "_path": "site-packages/datasets/utils/logging.py",
+        "path_type": "hardlink",
+        "sha256": "e2607c5cb945487703b86c6412cb3dd6c974a5f5f7ac862352245afba1d7dc8a",
+        "sha256_in_prefix": "e2607c5cb945487703b86c6412cb3dd6c974a5f5f7ac862352245afba1d7dc8a",
+        "size_in_bytes": 5383
+      },
+      {
+        "_path": "site-packages/datasets/utils/metadata.py",
+        "path_type": "hardlink",
+        "sha256": "1eb9a7f31528133c2924a1b763ab5f26de6dee75b5382c4d8df2d39446b1b2b2",
+        "sha256_in_prefix": "1eb9a7f31528133c2924a1b763ab5f26de6dee75b5382c4d8df2d39446b1b2b2",
+        "size_in_bytes": 9367
+      },
+      {
+        "_path": "site-packages/datasets/utils/patching.py",
+        "path_type": "hardlink",
+        "sha256": "89379bed71b87da2c928dca5ab9e44719c829dd51753f5c10ef38e92e0f3fec7",
+        "sha256_in_prefix": "89379bed71b87da2c928dca5ab9e44719c829dd51753f5c10ef38e92e0f3fec7",
+        "size_in_bytes": 4955
+      },
+      {
+        "_path": "site-packages/datasets/utils/py_utils.py",
+        "path_type": "hardlink",
+        "sha256": "bfe9eaedb2b27710833e20e2691ab5b2c105de99114e9427e0d57807198efb6b",
+        "sha256_in_prefix": "bfe9eaedb2b27710833e20e2691ab5b2c105de99114e9427e0d57807198efb6b",
+        "size_in_bytes": 23375
+      },
+      {
+        "_path": "site-packages/datasets/utils/resources/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets/utils/resources/creators.json",
+        "path_type": "hardlink",
+        "sha256": "5ed22931979f80139d4debd1ad04e4162b9f6e009ba7f8b2c6c7b2a61610927d",
+        "sha256_in_prefix": "5ed22931979f80139d4debd1ad04e4162b9f6e009ba7f8b2c6c7b2a61610927d",
+        "size_in_bytes": 257
+      },
+      {
+        "_path": "site-packages/datasets/utils/resources/languages.json",
+        "path_type": "hardlink",
+        "sha256": "674ad034fb1f8def33322f0a76fbf0c45e003f0c2a72c909154be13622c080f3",
+        "sha256_in_prefix": "674ad034fb1f8def33322f0a76fbf0c45e003f0c2a72c909154be13622c080f3",
+        "size_in_bytes": 199138
+      },
+      {
+        "_path": "site-packages/datasets/utils/resources/multilingualities.json",
+        "path_type": "hardlink",
+        "sha256": "d3651cf11b51cdf975de5f7c63f6a5666e47b8c6303f32fbf01d12e5ad57fbc7",
+        "sha256_in_prefix": "d3651cf11b51cdf975de5f7c63f6a5666e47b8c6303f32fbf01d12e5ad57fbc7",
+        "size_in_bytes": 205
+      },
+      {
+        "_path": "site-packages/datasets/utils/resources/readme_structure.yaml",
+        "path_type": "hardlink",
+        "sha256": "84d7fd9aca01670e637da910ac36f401ff13df6e535dd71a1ec00ed8c51c66f6",
+        "sha256_in_prefix": "84d7fd9aca01670e637da910ac36f401ff13df6e535dd71a1ec00ed8c51c66f6",
+        "size_in_bytes": 3877
+      },
+      {
+        "_path": "site-packages/datasets/utils/resources/size_categories.json",
+        "path_type": "hardlink",
+        "sha256": "ff99c03fbcfc47ab7bfc67c447cd50b9d14ee98d6da98bb8016aebe00a2df12f",
+        "sha256_in_prefix": "ff99c03fbcfc47ab7bfc67c447cd50b9d14ee98d6da98bb8016aebe00a2df12f",
+        "size_in_bytes": 171
+      },
+      {
+        "_path": "site-packages/datasets/utils/sharding.py",
+        "path_type": "hardlink",
+        "sha256": "5414386d12508a330d0d04e015bd7f75d950dbcc00700d1a429e1efb58c52009",
+        "sha256_in_prefix": "5414386d12508a330d0d04e015bd7f75d950dbcc00700d1a429e1efb58c52009",
+        "size_in_bytes": 4215
+      },
+      {
+        "_path": "site-packages/datasets/utils/stratify.py",
+        "path_type": "hardlink",
+        "sha256": "f8c55a2e68a36211b2283a67652f40f128877a4688c959bce0757220840e99f8",
+        "sha256_in_prefix": "f8c55a2e68a36211b2283a67652f40f128877a4688c959bce0757220840e99f8",
+        "size_in_bytes": 4085
+      },
+      {
+        "_path": "site-packages/datasets/utils/tf_utils.py",
+        "path_type": "hardlink",
+        "sha256": "4f73b2b0b19b90eef2f89fa8f4e546ca7f65fa5f80debba3fb6e0933f5142e6f",
+        "sha256_in_prefix": "4f73b2b0b19b90eef2f89fa8f4e546ca7f65fa5f80debba3fb6e0933f5142e6f",
+        "size_in_bytes": 24448
+      },
+      {
+        "_path": "site-packages/datasets/utils/tqdm.py",
+        "path_type": "hardlink",
+        "sha256": "e381748367c1a49c12861d65f3c3cfed9f24062845580fd879ee2c8e2412c5eb",
+        "sha256_in_prefix": "e381748367c1a49c12861d65f3c3cfed9f24062845580fd879ee2c8e2412c5eb",
+        "size_in_bytes": 4303
+      },
+      {
+        "_path": "site-packages/datasets/utils/track.py",
+        "path_type": "hardlink",
+        "sha256": "33cd4218b9f73322731e6f7c09091b177ff50c6edebd0b30f95e76fc1a76a5a2",
+        "sha256_in_prefix": "33cd4218b9f73322731e6f7c09091b177ff50c6edebd0b30f95e76fc1a76a5a2",
+        "size_in_bytes": 1838
+      },
+      {
+        "_path": "site-packages/datasets/utils/typing.py",
+        "path_type": "hardlink",
+        "sha256": "1b5d72b569b08ea5626b621dce2443216bd0e262c979efac2b38097c7a94d7a1",
+        "sha256_in_prefix": "1b5d72b569b08ea5626b621dce2443216bd0e262c979efac2b38097c7a94d7a1",
+        "size_in_bytes": 205
+      },
+      {
+        "_path": "site-packages/datasets/utils/version.py",
+        "path_type": "hardlink",
+        "sha256": "67cd9c1e98d36d0549c96827c1253c0ec5b61b4cbeb126d2a0e55e42b01db3d9",
+        "sha256_in_prefix": "67cd9c1e98d36d0549c96827c1253c0ec5b61b4cbeb126d2a0e55e42b01db3d9",
+        "size_in_bytes": 3281
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "c8f9652d20c4d62c27c44e904699376d630c0b9337e6de4c91b989e16805d303",
+        "sha256_in_prefix": "c8f9652d20c4d62c27c44e904699376d630c0b9337e6de4c91b989e16805d303",
+        "size_in_bytes": 19311
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "4e198dcc66a2a975805b51adfb04923cd1ff7f09e0cf8ca04a7974d45b56e86a",
+        "sha256_in_prefix": "4e198dcc66a2a975805b51adfb04923cd1ff7f09e0cf8ca04a7974d45b56e86a",
+        "size_in_bytes": 19464
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "5b31dc498f2b7a9660e06291ccae54c96ca0f929dea65b719c4dce19c7d078ed",
+        "sha256_in_prefix": "5b31dc498f2b7a9660e06291ccae54c96ca0f929dea65b719c4dce19c7d078ed",
+        "size_in_bytes": 119
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "88cfa1e00ece402ad9aabdcbda6c22c8cb4f7858fcc381c01f3988e39cb7b60d",
+        "sha256_in_prefix": "88cfa1e00ece402ad9aabdcbda6c22c8cb4f7858fcc381c01f3988e39cb7b60d",
+        "size_in_bytes": 69
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/licenses/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "2f4141636ded08d1cb9afb0e2806ee9879fc5996482bdf2c1f9dc96318407215",
+        "sha256_in_prefix": "2f4141636ded08d1cb9afb0e2806ee9879fc5996482bdf2c1f9dc96318407215",
+        "size_in_bytes": 327
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358
+      },
+      {
+        "_path": "site-packages/datasets-4.0.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f40f39ed8bc2426fc383752378a9163f3f6c0c1a2cd2ddf3376a5fe64ad37a64",
+        "sha256_in_prefix": "f40f39ed8bc2426fc383752378a9163f3f6c0c1a2cd2ddf3376a5fe64ad37a64",
+        "size_in_bytes": 9
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/arrow_dataset.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/arrow_reader.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/arrow_writer.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/builder.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/combine.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/commands/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/commands/__pycache__/datasets_cli.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/commands/__pycache__/delete_from_hub.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/commands/__pycache__/env.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/commands/__pycache__/test.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/config.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/data_files.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/dataset_dict.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/distributed.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/download/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/download/__pycache__/download_config.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/download/__pycache__/download_manager.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/download/__pycache__/streaming_download_manager.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/exceptions.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/_torchcodec.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/audio.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/features.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/image.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/pdf.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/translation.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/features/__pycache__/video.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/filesystems/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/filesystems/__pycache__/compression.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/fingerprint.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/formatting.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/jax_formatter.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/np_formatter.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/polars_formatter.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/tf_formatter.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/formatting/__pycache__/torch_formatter.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/hub.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/info.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/inspect.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/abc.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/csv.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/generator.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/json.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/parquet.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/spark.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/sql.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/io/__pycache__/text.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/iterable_dataset.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/keyhash.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/load.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/naming.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/arrow/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/arrow/__pycache__/arrow.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/audiofolder/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/audiofolder/__pycache__/audiofolder.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/cache/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/cache/__pycache__/cache.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/csv/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/csv/__pycache__/csv.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/folder_based_builder/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/folder_based_builder/__pycache__/folder_based_builder.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/generator/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/generator/__pycache__/generator.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/imagefolder/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/imagefolder/__pycache__/imagefolder.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/json/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/json/__pycache__/json.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/pandas/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/pandas/__pycache__/pandas.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/parquet/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/parquet/__pycache__/parquet.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/pdffolder/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/pdffolder/__pycache__/pdffolder.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/spark/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/spark/__pycache__/spark.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/sql/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/sql/__pycache__/sql.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/text/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/text/__pycache__/text.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/videofolder/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/videofolder/__pycache__/videofolder.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/webdataset/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/webdataset/__pycache__/_tenbin.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/webdataset/__pycache__/webdataset.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/xml/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/packaged_modules/xml/__pycache__/xml.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/parallel/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/parallel/__pycache__/parallel.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/search.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/splits.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/streaming.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/__pycache__/table.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/_dataset_viewer.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/_dill.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/_filelock.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/deprecation_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/doc_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/experimental.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/extract.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/file_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/filelock.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/hub.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/info_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/logging.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/metadata.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/patching.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/py_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/resources/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/sharding.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/stratify.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/tf_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/tqdm.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/track.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/typing.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/datasets/utils/__pycache__/version.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Scripts/datasets-cli-script.py",
+        "path_type": "windows_python_entry_point_script"
+      },
+      {
+        "_path": "Scripts/datasets-cli.exe",
+        "path_type": "windows_python_entry_point_exe"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "12f4fded6326b22a08f0c82a1d9a9e5fe30a70e48c47a83a1ef4cd9aefd7ffac",
+  "size": 356765,
+  "subdir": "noarch",
+  "timestamp": 1755878391000,
+  "url": "https://conda.anaconda.org/conda-forge/noarch/datasets-4.0.0-pyhcf101f3_0.conda",
+  "version": "4.0.0"
+}

@@ -1,0 +1,124 @@
+{
+  "build": "py312h79d111c_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.12,<3.13.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.2,<15",
+    "vc14_runtime >=14.29.30133"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\hf-xet-1.1.8-py312h79d111c_0",
+  "files": [
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/INSTALLER",
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/METADATA",
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/RECORD",
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/REQUESTED",
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/WHEEL",
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/direct_url.json",
+    "Lib/site-packages/hf_xet-1.1.8.dist-info/licenses/LICENSE",
+    "Lib/site-packages/hf_xet/__init__.py",
+    "Lib/site-packages/hf_xet/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/hf_xet/__pycache__/__init__.cpython-313.pyc",
+    "Lib/site-packages/hf_xet/hf_xet.pyd"
+  ],
+  "fn": "hf-xet-1.1.8-py312h79d111c_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\hf-xet-1.1.8-py312h79d111c_0",
+    "type": 1
+  },
+  "md5": "d9129aecf4b21b81aa4deab1e0292053",
+  "name": "hf-xet",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\hf-xet-1.1.8-py312h79d111c_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "412daffed5629c175b67945b68061b0fb2c3d029f2a8580d82c9f7136bbb6896",
+        "sha256_in_prefix": "412daffed5629c175b67945b68061b0fb2c3d029f2a8580d82c9f7136bbb6896",
+        "size_in_bytes": 879
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2c9e53aa9f516b73617498ceea45c7881dc91e0efde4fd9390f5c68f71f8336a",
+        "sha256_in_prefix": "2c9e53aa9f516b73617498ceea45c7881dc91e0efde4fd9390f5c68f71f8336a",
+        "size_in_bytes": 771
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "24ec392a569b18df10875202864c1e85e2a572cc6ce867708287b3fa7e06c178",
+        "sha256_in_prefix": "24ec392a569b18df10875202864c1e85e2a572cc6ce867708287b3fa7e06c178",
+        "size_in_bytes": 94
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "49f366748bb831082e9a4bfacaced07d34c73564b91772b74f1740361212736d",
+        "sha256_in_prefix": "49f366748bb831082e9a4bfacaced07d34c73564b91772b74f1740361212736d",
+        "size_in_bytes": 86
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet-1.1.8.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "sha256_in_prefix": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "size_in_bytes": 11357
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "13c50377243c82567f9ef7bd84711fdb66cf6a783cf912b1e15b80a5761e414a",
+        "sha256_in_prefix": "13c50377243c82567f9ef7bd84711fdb66cf6a783cf912b1e15b80a5761e414a",
+        "size_in_bytes": 107
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "a6bde3ab4f9dc19406bf3b30cd80b89a859c55b44cc01ac8cf9314128cf71ff3",
+        "sha256_in_prefix": "a6bde3ab4f9dc19406bf3b30cd80b89a859c55b44cc01ac8cf9314128cf71ff3",
+        "size_in_bytes": 348
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet/__pycache__/__init__.cpython-313.pyc",
+        "path_type": "hardlink",
+        "sha256": "d00c14c7dfd4f8336b178aa7c50aab4ff7a4ee4d7474bca595e586becd8d805a",
+        "sha256_in_prefix": "d00c14c7dfd4f8336b178aa7c50aab4ff7a4ee4d7474bca595e586becd8d805a",
+        "size_in_bytes": 307
+      },
+      {
+        "_path": "Lib/site-packages/hf_xet/hf_xet.pyd",
+        "path_type": "hardlink",
+        "sha256": "80ae15a865e3b6ecd77592f6bfb8f54d61faf759f769ae07f11c4edf135b5dc0",
+        "sha256_in_prefix": "80ae15a865e3b6ecd77592f6bfb8f54d61faf759f769ae07f11c4edf135b5dc0",
+        "size_in_bytes": 6837576
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "99f9a8a88a64a0dca5370908811098d806209bc1adefa7bbe3a80d935495340f",
+  "size": 2580743,
+  "subdir": "win-64",
+  "timestamp": 1755727586000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/hf-xet-1.1.8-py312h79d111c_0.conda",
+  "version": "1.1.8"
+}

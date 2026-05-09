@@ -1,0 +1,228 @@
+{
+  "build": "py312h44068b5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [
+    "flax >=0.6.3",
+    "numpy >=1.21.6",
+    "paddlepaddle >=2.4.1",
+    "tensorflow >=2.11.0",
+    "jax >=0.3.25",
+    "jaxlib >=0.3.25",
+    "mlx >=0.0.9",
+    "pytorch >=1.10"
+  ],
+  "depends": [
+    "python >=3.12,<3.13.0a0",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\safetensors-0.5.3-py312h44068b5_0",
+  "files": [
+    "Lib/site-packages/safetensors-0.5.3.dist-info/INSTALLER",
+    "Lib/site-packages/safetensors-0.5.3.dist-info/METADATA",
+    "Lib/site-packages/safetensors-0.5.3.dist-info/RECORD",
+    "Lib/site-packages/safetensors-0.5.3.dist-info/REQUESTED",
+    "Lib/site-packages/safetensors-0.5.3.dist-info/WHEEL",
+    "Lib/site-packages/safetensors-0.5.3.dist-info/direct_url.json",
+    "Lib/site-packages/safetensors/__init__.py",
+    "Lib/site-packages/safetensors/__init__.pyi",
+    "Lib/site-packages/safetensors/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/safetensors/__pycache__/flax.cpython-312.pyc",
+    "Lib/site-packages/safetensors/__pycache__/mlx.cpython-312.pyc",
+    "Lib/site-packages/safetensors/__pycache__/numpy.cpython-312.pyc",
+    "Lib/site-packages/safetensors/__pycache__/paddle.cpython-312.pyc",
+    "Lib/site-packages/safetensors/__pycache__/tensorflow.cpython-312.pyc",
+    "Lib/site-packages/safetensors/__pycache__/torch.cpython-312.pyc",
+    "Lib/site-packages/safetensors/_safetensors_rust.pyd",
+    "Lib/site-packages/safetensors/flax.py",
+    "Lib/site-packages/safetensors/mlx.py",
+    "Lib/site-packages/safetensors/numpy.py",
+    "Lib/site-packages/safetensors/paddle.py",
+    "Lib/site-packages/safetensors/py.typed",
+    "Lib/site-packages/safetensors/tensorflow.py",
+    "Lib/site-packages/safetensors/torch.py"
+  ],
+  "fn": "safetensors-0.5.3-py312h44068b5_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\safetensors-0.5.3-py312h44068b5_0",
+    "type": 1
+  },
+  "md5": "c189c7e22fea022e7260ae8e1ffe3fe7",
+  "name": "safetensors",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\safetensors-0.5.3-py312h44068b5_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/safetensors-0.5.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/safetensors-0.5.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "a11327ffdaa94394df59ae1bce22da70eca0d344f914319eb90388337cc30729",
+        "sha256_in_prefix": "a11327ffdaa94394df59ae1bce22da70eca0d344f914319eb90388337cc30729",
+        "size_in_bytes": 3842
+      },
+      {
+        "_path": "Lib/site-packages/safetensors-0.5.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "f4d10172bcb5b934dfa6cf7a9cbd6b37e625ab2d17895bf14d65019000dafbda",
+        "sha256_in_prefix": "f4d10172bcb5b934dfa6cf7a9cbd6b37e625ab2d17895bf14d65019000dafbda",
+        "size_in_bytes": 1655
+      },
+      {
+        "_path": "Lib/site-packages/safetensors-0.5.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/safetensors-0.5.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "05464b82d10d5136f73071d9abb075e9d217e2cd707a64534881714cabdff225",
+        "sha256_in_prefix": "05464b82d10d5136f73071d9abb075e9d217e2cd707a64534881714cabdff225",
+        "size_in_bytes": 94
+      },
+      {
+        "_path": "Lib/site-packages/safetensors-0.5.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "e87f4c7b3aaf582ec445743e2a9245c15300a364bd9f70cefe73a3f0fe336b9a",
+        "sha256_in_prefix": "e87f4c7b3aaf582ec445743e2a9245c15300a364bd9f70cefe73a3f0fe336b9a",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ac58595761c15432228d4db12a383ed2f8932c44dafb230b320142f7ee3b85d7",
+        "sha256_in_prefix": "ac58595761c15432228d4db12a383ed2f8932c44dafb230b320142f7ee3b85d7",
+        "size_in_bytes": 171
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "99aea16a2a7bd3da828ba019abd902cad373141fb779e5177e2b2aa3d2afe39f",
+        "sha256_in_prefix": "99aea16a2a7bd3da828ba019abd902cad373141fb779e5177e2b2aa3d2afe39f",
+        "size_in_bytes": 3756
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "c3b0e14ba3339eabd327d4f453df50560972f767bc857cf864db3b9314961351",
+        "sha256_in_prefix": "c3b0e14ba3339eabd327d4f453df50560972f767bc857cf864db3b9314961351",
+        "size_in_bytes": 319
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/flax.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "7d28743a77f3ce1744991620638a6dce21b170a423204e4cd6abe6aa48bae4a2",
+        "sha256_in_prefix": "7d28743a77f3ce1744991620638a6dce21b170a423204e4cd6abe6aa48bae4a2",
+        "size_in_bytes": 5242
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/mlx.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "0bcf89ac985816c2995069dc5b89a1933bb6e2d836ca1ed9f6bfc264668256ee",
+        "sha256_in_prefix": "0bcf89ac985816c2995069dc5b89a1933bb6e2d836ca1ed9f6bfc264668256ee",
+        "size_in_bytes": 5356
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/numpy.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "43597de0adf49400074a0b85801a52dac6a426a91c8dae6be8f3814152533d99",
+        "sha256_in_prefix": "43597de0adf49400074a0b85801a52dac6a426a91c8dae6be8f3814152533d99",
+        "size_in_bytes": 7111
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/paddle.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "2af998dcd21d4b9fce7904cfa8cab7cfa24602918ae4bc6996f5773a7be7ee7b",
+        "sha256_in_prefix": "2af998dcd21d4b9fce7904cfa8cab7cfa24602918ae4bc6996f5773a7be7ee7b",
+        "size_in_bytes": 5586
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/tensorflow.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "c0c13d030ead7ba2ed147d4c06010327870c82aea9d6f434aa294f937b207a3d",
+        "sha256_in_prefix": "c0c13d030ead7ba2ed147d4c06010327870c82aea9d6f434aa294f937b207a3d",
+        "size_in_bytes": 5397
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/__pycache__/torch.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "7f4876b83d93fe05c1d895054420019167fbdc6c02a03deacca6f93a6293a979",
+        "sha256_in_prefix": "7f4876b83d93fe05c1d895054420019167fbdc6c02a03deacca6f93a6293a979",
+        "size_in_bytes": 22837
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/_safetensors_rust.pyd",
+        "path_type": "hardlink",
+        "sha256": "b2f5f6fbdfd59079f091e8676dd07ae54744dbabe897e21681c5403c690ab43f",
+        "sha256_in_prefix": "b2f5f6fbdfd59079f091e8676dd07ae54744dbabe897e21681c5403c690ab43f",
+        "size_in_bytes": 690448
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/flax.py",
+        "path_type": "hardlink",
+        "sha256": "02ec98d981f14c1cb8c5e40bc6103232579d1f2929cf442ccacd7778a8873588",
+        "sha256_in_prefix": "02ec98d981f14c1cb8c5e40bc6103232579d1f2929cf442ccacd7778a8873588",
+        "size_in_bytes": 3846
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/mlx.py",
+        "path_type": "hardlink",
+        "sha256": "ece4c5b5b766188a8b9eb8e8ff7e9125127bcead5a23a1dab2f44f2c1dddfc6c",
+        "sha256_in_prefix": "ece4c5b5b766188a8b9eb8e8ff7e9125127bcead5a23a1dab2f44f2c1dddfc6c",
+        "size_in_bytes": 3837
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/numpy.py",
+        "path_type": "hardlink",
+        "sha256": "e59ff048547155bb005e99de8f6ceeaad7582bd2be9ea66cd4413f1b5e02e829",
+        "sha256_in_prefix": "e59ff048547155bb005e99de8f6ceeaad7582bd2be9ea66cd4413f1b5e02e829",
+        "size_in_bytes": 4937
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/paddle.py",
+        "path_type": "hardlink",
+        "sha256": "57f4424d7ca68b63c9006fe3038faa9dfcdb600501ffbe156185c5ce15d32d83",
+        "sha256_in_prefix": "57f4424d7ca68b63c9006fe3038faa9dfcdb600501ffbe156185c5ce15d32d83",
+        "size_in_bytes": 4175
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/tensorflow.py",
+        "path_type": "hardlink",
+        "sha256": "e9769405cc66d312f8ba535cbd5b2594a67fa89feb052944e74acd9c40823584",
+        "sha256_in_prefix": "e9769405cc66d312f8ba535cbd5b2594a67fa89feb052944e74acd9c40823584",
+        "size_in_bytes": 3890
+      },
+      {
+        "_path": "Lib/site-packages/safetensors/torch.py",
+        "path_type": "hardlink",
+        "sha256": "a95be924990d99bd45696f468f50e594682a7c0d70943a90467e43c84216a3dd",
+        "sha256_in_prefix": "a95be924990d99bd45696f468f50e594682a7c0d70943a90467e43c84216a3dd",
+        "size_in_bytes": 17822
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "4981028f776c5f470acc2d0a5e0be45d2ed14aa8077a8b223062dd8a19320986",
+  "size": 334434,
+  "subdir": "win-64",
+  "timestamp": 1741361981000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/safetensors-0.5.3-py312h44068b5_0.conda",
+  "version": "0.5.3"
+}

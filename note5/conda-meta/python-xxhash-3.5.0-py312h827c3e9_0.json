@@ -1,0 +1,156 @@
+{
+  "build": "py312h827c3e9_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [],
+  "depends": [
+    "python >=3.12,<3.13.0a0",
+    "vc >=14.2,<15.0a0",
+    "vs2015_runtime >=14.29.30133,<15.0a0",
+    "xxhash >=0.8.0,<0.8.1.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\python-xxhash-3.5.0-py312h827c3e9_0",
+  "files": [
+    "Lib/site-packages/xxhash-3.5.0.dist-info/INSTALLER",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/LICENSE",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/METADATA",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/RECORD",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/REQUESTED",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/WHEEL",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/direct_url.json",
+    "Lib/site-packages/xxhash-3.5.0.dist-info/top_level.txt",
+    "Lib/site-packages/xxhash/__init__.py",
+    "Lib/site-packages/xxhash/__init__.pyi",
+    "Lib/site-packages/xxhash/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/xxhash/__pycache__/version.cpython-312.pyc",
+    "Lib/site-packages/xxhash/_xxhash.cp312-win_amd64.pyd",
+    "Lib/site-packages/xxhash/py.typed",
+    "Lib/site-packages/xxhash/version.py"
+  ],
+  "fn": "python-xxhash-3.5.0-py312h827c3e9_0.conda",
+  "license": "BSD-2-Clause",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\python-xxhash-3.5.0-py312h827c3e9_0",
+    "type": 1
+  },
+  "md5": "ca9d50e415dcc10d364814b955f72303",
+  "name": "python-xxhash",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\python-xxhash-3.5.0-py312h827c3e9_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "f8e9ef00c78be4d2da526b2c37e4099c920c7fe0b9d943bf0daeb2efc30a3a5b",
+        "sha256_in_prefix": "f8e9ef00c78be4d2da526b2c37e4099c920c7fe0b9d943bf0daeb2efc30a3a5b",
+        "size_in_bytes": 1313
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "6bb6c3c4a70614ae4e7befd732dd92a8ef8c36e110acdb47114ee651d069e469",
+        "sha256_in_prefix": "6bb6c3c4a70614ae4e7befd732dd92a8ef8c36e110acdb47114ee651d069e469",
+        "size_in_bytes": 13148
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "b25653dada76e8516e3063f6bba0dc886aa2eda8e5089ba28f48d076adfd7b23",
+        "sha256_in_prefix": "b25653dada76e8516e3063f6bba0dc886aa2eda8e5089ba28f48d076adfd7b23",
+        "size_in_bytes": 1138
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "def89d9c3b99f904a71c8c4b84d6c8d6020cf8a83211c307b99bafd6658f77f4",
+        "sha256_in_prefix": "def89d9c3b99f904a71c8c4b84d6c8d6020cf8a83211c307b99bafd6658f77f4",
+        "size_in_bytes": 101
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "67c9b8751d7a219f7ac426985a1283b60094b35ce24a194340d373f681fe41b1",
+        "sha256_in_prefix": "67c9b8751d7a219f7ac426985a1283b60094b35ce24a194340d373f681fe41b1",
+        "size_in_bytes": 93
+      },
+      {
+        "_path": "Lib/site-packages/xxhash-3.5.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "d4f3d204ffa09e31b9f44e5b8a0ccc4f3993e815568c7c27a733228ac3d66792",
+        "sha256_in_prefix": "d4f3d204ffa09e31b9f44e5b8a0ccc4f3993e815568c7c27a733228ac3d66792",
+        "size_in_bytes": 15
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "98f11d8a1c43314d2b8cb5ae9b716b53d51ada343eaf37dec1880883e27e2657",
+        "sha256_in_prefix": "98f11d8a1c43314d2b8cb5ae9b716b53d51ada343eaf37dec1880883e27e2657",
+        "size_in_bytes": 1147
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "4defa15068825bfe18eb9972ac608e81e42b2f7e574c533eaae9dbcf447d3221",
+        "sha256_in_prefix": "4defa15068825bfe18eb9972ac608e81e42b2f7e574c533eaae9dbcf447d3221",
+        "size_in_bytes": 1786
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "d768078e73312a74f250f16d18f563d7f7f47d709af7fba45570b93081424946",
+        "sha256_in_prefix": "d768078e73312a74f250f16d18f563d7f7f47d709af7fba45570b93081424946",
+        "size_in_bytes": 989
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/__pycache__/version.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "90adc94db3f2b99f3cda0a4e030c87bdb9059567cfb9e4f555f18e45422d7132",
+        "sha256_in_prefix": "90adc94db3f2b99f3cda0a4e030c87bdb9059567cfb9e4f555f18e45422d7132",
+        "size_in_bytes": 195
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/_xxhash.cp312-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "4ccb046bc435a3401dc18d80fed1999494fa968bcc74b37799bd4fb7a4816ce7",
+        "sha256_in_prefix": "4ccb046bc435a3401dc18d80fed1999494fa968bcc74b37799bd4fb7a4816ce7",
+        "size_in_bytes": 45840
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "Lib/site-packages/xxhash/version.py",
+        "path_type": "hardlink",
+        "sha256": "5d178bd6c42eb3861ad725503f509033a4176489a999c15c0c1304f0c8acb8bc",
+        "sha256_in_prefix": "5d178bd6c42eb3861ad725503f509033a4176489a999c15c0c1304f0c8acb8bc",
+        "size_in_bytes": 44
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "61c51a42c3c1b892f9471f8546845cb2d5fc3d225be3e5af1654657db7000b04",
+  "size": 33010,
+  "subdir": "win-64",
+  "timestamp": 1737043126000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/python-xxhash-3.5.0-py312h827c3e9_0.conda",
+  "version": "3.5.0"
+}

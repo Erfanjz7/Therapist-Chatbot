@@ -1,0 +1,137 @@
+{
+  "build": "pyhf298e5d_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.9"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\frozenlist-1.7.0-pyhf298e5d_0",
+  "files": [
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/INSTALLER",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/METADATA",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/RECORD",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/REQUESTED",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/WHEEL",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/direct_url.json",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/frozenlist-1.7.0.dist-info/top_level.txt",
+    "Lib/site-packages/frozenlist/__init__.py",
+    "Lib/site-packages/frozenlist/__init__.pyi",
+    "Lib/site-packages/frozenlist/_frozenlist.pyx",
+    "Lib/site-packages/frozenlist/py.typed",
+    "Lib/site-packages/frozenlist/__pycache__/__init__.cpython-312.pyc"
+  ],
+  "fn": "frozenlist-1.7.0-pyhf298e5d_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\frozenlist-1.7.0-pyhf298e5d_0",
+    "type": 1
+  },
+  "md5": "3998c9592e3db2f6809e4585280415f4",
+  "name": "frozenlist",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\frozenlist-1.7.0-pyhf298e5d_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "8b5ed851b564399a4c8490e7c8eec172108b7b222576dc7aaed8f920a5581b40",
+        "sha256_in_prefix": "8b5ed851b564399a4c8490e7c8eec172108b7b222576dc7aaed8f920a5581b40",
+        "size_in_bytes": 18620
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "bc4cfb3833669a977cbbdbcaf485805af1be0aa20c345f0846ccfc3ee661e231",
+        "sha256_in_prefix": "bc4cfb3833669a977cbbdbcaf485805af1be0aa20c345f0846ccfc3ee661e231",
+        "size_in_bytes": 1067
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "c5787e74c1a706f701ecd174a88847347ab1a331c0db154cc48b3d9c4e6f12ee",
+        "sha256_in_prefix": "c5787e74c1a706f701ecd174a88847347ab1a331c0db154cc48b3d9c4e6f12ee",
+        "size_in_bytes": 106
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6fd5243e92dd7f98ec69c7ac377728e74905709ff527a5bf98d6d0263c04f5b6",
+        "sha256_in_prefix": "6fd5243e92dd7f98ec69c7ac377728e74905709ff527a5bf98d6d0263c04f5b6",
+        "size_in_bytes": 11332
+      },
+      {
+        "_path": "site-packages/frozenlist-1.7.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8e2bedc6c3d70379cadd60565b62d6e4cb6efc61edf14640d7735e0acd9c2ae0",
+        "sha256_in_prefix": "8e2bedc6c3d70379cadd60565b62d6e4cb6efc61edf14640d7735e0acd9c2ae0",
+        "size_in_bytes": 11
+      },
+      {
+        "_path": "site-packages/frozenlist/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "94ae6c8a4289d1396d76e1510eb20753da34b54ffac2c822e37909d2fb9c04ec",
+        "sha256_in_prefix": "94ae6c8a4289d1396d76e1510eb20753da34b54ffac2c822e37909d2fb9c04ec",
+        "size_in_bytes": 2108
+      },
+      {
+        "_path": "site-packages/frozenlist/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "bcc128112d7119e80fb555e80a2f57c9d11e1eccae22af8a75e5f03f93ddb1a0",
+        "sha256_in_prefix": "bcc128112d7119e80fb555e80a2f57c9d11e1eccae22af8a75e5f03f93ddb1a0",
+        "size_in_bytes": 1470
+      },
+      {
+        "_path": "site-packages/frozenlist/_frozenlist.pyx",
+        "path_type": "hardlink",
+        "sha256": "b7e6868ee12256dfcc64f049d119eb69abd598f04ae9aaf3de2e3c66f5ee62c5",
+        "sha256_in_prefix": "b7e6868ee12256dfcc64f049d119eb69abd598f04ae9aaf3de2e3c66f5ee62c5",
+        "size_in_bytes": 3708
+      },
+      {
+        "_path": "site-packages/frozenlist/py.typed",
+        "path_type": "hardlink",
+        "sha256": "b28c3db284f03fd4ff80401049587b19bf3ce79874e0dc2686cd967be2518193",
+        "sha256_in_prefix": "b28c3db284f03fd4ff80401049587b19bf3ce79874e0dc2686cd967be2518193",
+        "size_in_bytes": 7
+      },
+      {
+        "_path": "Lib/site-packages/frozenlist/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "d065c6c76ba07c148b07102f89fd14e39e4f0b2c022ad671bbef8fda9431ba1b",
+  "size": 18952,
+  "subdir": "noarch",
+  "timestamp": 1752167260000,
+  "track_features": "frozenlist_no_compile",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/frozenlist-1.7.0-pyhf298e5d_0.conda",
+  "version": "1.7.0"
+}

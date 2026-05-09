@@ -1,0 +1,161 @@
+{
+  "build": "pyh62beb40_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "python >=3.9",
+    "typing-extensions >=4.1.0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\multidict-6.6.3-pyh62beb40_0",
+  "files": [
+    "Lib/site-packages/multidict-6.6.3.dist-info/INSTALLER",
+    "Lib/site-packages/multidict-6.6.3.dist-info/METADATA",
+    "Lib/site-packages/multidict-6.6.3.dist-info/RECORD",
+    "Lib/site-packages/multidict-6.6.3.dist-info/REQUESTED",
+    "Lib/site-packages/multidict-6.6.3.dist-info/WHEEL",
+    "Lib/site-packages/multidict-6.6.3.dist-info/direct_url.json",
+    "Lib/site-packages/multidict-6.6.3.dist-info/licenses/LICENSE",
+    "Lib/site-packages/multidict-6.6.3.dist-info/top_level.txt",
+    "Lib/site-packages/multidict/__init__.py",
+    "Lib/site-packages/multidict/_abc.py",
+    "Lib/site-packages/multidict/_compat.py",
+    "Lib/site-packages/multidict/_multidict_py.py",
+    "Lib/site-packages/multidict/py.typed",
+    "Lib/site-packages/multidict/__pycache__/__init__.cpython-312.pyc",
+    "Lib/site-packages/multidict/__pycache__/_abc.cpython-312.pyc",
+    "Lib/site-packages/multidict/__pycache__/_compat.cpython-312.pyc",
+    "Lib/site-packages/multidict/__pycache__/_multidict_py.cpython-312.pyc"
+  ],
+  "fn": "multidict-6.6.3-pyh62beb40_0.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\multidict-6.6.3-pyh62beb40_0",
+    "type": 1
+  },
+  "md5": "36b9579bd0896b224df0424e46efc1b5",
+  "name": "multidict",
+  "noarch": "python",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\multidict-6.6.3-pyh62beb40_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "59e4013e69903fa028be4506e5907e0a03ca7c8369efeb48a1eccc8542f52092",
+        "sha256_in_prefix": "59e4013e69903fa028be4506e5907e0a03ca7c8369efeb48a1eccc8542f52092",
+        "size_in_bytes": 5270
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "cbc8d9dfad4f3e832a2b3ef35cb94310329fe5b43327dc5b9ed658df97f66793",
+        "sha256_in_prefix": "cbc8d9dfad4f3e832a2b3ef35cb94310329fe5b43327dc5b9ed658df97f66793",
+        "size_in_bytes": 1273
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "sha256_in_prefix": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "ecbc6f105a7a3440776365176e9684803aeb52cf48094611170aea7046e44fe7",
+        "sha256_in_prefix": "ecbc6f105a7a3440776365176e9684803aeb52cf48094611170aea7046e44fe7",
+        "size_in_bytes": 105
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "93d11a968e2f0f36373c40811ff6d20e173f58c3cab5884cd6617bbfd795492a",
+        "sha256_in_prefix": "93d11a968e2f0f36373c40811ff6d20e173f58c3cab5884cd6617bbfd795492a",
+        "size_in_bytes": 611
+      },
+      {
+        "_path": "site-packages/multidict-6.6.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "f9eb83125924e7faa499f209ed68aa09a6f4d999521595b29de8ca839f6a6504",
+        "sha256_in_prefix": "f9eb83125924e7faa499f209ed68aa09a6f4d999521595b29de8ca839f6a6504",
+        "size_in_bytes": 10
+      },
+      {
+        "_path": "site-packages/multidict/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3b46f462afa3576e9873e033a867ec674dc7e749607690875f14f0d61184df8d",
+        "sha256_in_prefix": "3b46f462afa3576e9873e033a867ec674dc7e749607690875f14f0d61184df8d",
+        "size_in_bytes": 1227
+      },
+      {
+        "_path": "site-packages/multidict/_abc.py",
+        "path_type": "hardlink",
+        "sha256": "7bfd090c98bb13a2d64b4037814275ed29200cb96683c7df8dfca54eefef6e87",
+        "sha256_in_prefix": "7bfd090c98bb13a2d64b4037814275ed29200cb96683c7df8dfca54eefef6e87",
+        "size_in_bytes": 2402
+      },
+      {
+        "_path": "site-packages/multidict/_compat.py",
+        "path_type": "hardlink",
+        "sha256": "4dc463092b64da2218d7f0f00cd8fc90da49450f6bb4b8fdd97be4d73d86fda9",
+        "sha256_in_prefix": "4dc463092b64da2218d7f0f00cd8fc90da49450f6bb4b8fdd97be4d73d86fda9",
+        "size_in_bytes": 422
+      },
+      {
+        "_path": "site-packages/multidict/_multidict_py.py",
+        "path_type": "hardlink",
+        "sha256": "546439f0fed539dea545fdd65408a76fad9a0f5e833dd01646debcaa68893171",
+        "sha256_in_prefix": "546439f0fed539dea545fdd65408a76fad9a0f5e833dd01646debcaa68893171",
+        "size_in_bytes": 39955
+      },
+      {
+        "_path": "site-packages/multidict/py.typed",
+        "path_type": "hardlink",
+        "sha256": "7bd6e66c7dd4171b1a6d0ae73453c6f6ac485f3b706dc33a20a0d89ef670a6b6",
+        "sha256_in_prefix": "7bd6e66c7dd4171b1a6d0ae73453c6f6ac485f3b706dc33a20a0d89ef670a6b6",
+        "size_in_bytes": 15
+      },
+      {
+        "_path": "Lib/site-packages/multidict/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/multidict/__pycache__/_abc.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/multidict/__pycache__/_compat.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "Lib/site-packages/multidict/__pycache__/_multidict_py.cpython-312.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "c4257649d1be3d19a97213457032073737cd3179bd0ed3bd2b9885955d11f6b8",
+  "size": 37036,
+  "subdir": "noarch",
+  "timestamp": 1751310675000,
+  "track_features": "multidict_no_compile",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/multidict-6.6.3-pyh62beb40_0.conda",
+  "version": "6.6.3"
+}

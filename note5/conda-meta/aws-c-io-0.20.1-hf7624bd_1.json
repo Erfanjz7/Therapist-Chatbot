@@ -1,0 +1,277 @@
+{
+  "build": "hf7624bd_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208",
+    "ucrt >=10.0.20348.0",
+    "aws-c-cal >=0.9.2,<0.9.3.0a0",
+    "aws-c-common >=0.12.3,<0.12.4.0a0"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\aws-c-io-0.20.1-hf7624bd_1",
+  "files": [
+    "Library/bin/aws-c-io.dll",
+    "Library/include/aws/io/async_stream.h",
+    "Library/include/aws/io/channel.h",
+    "Library/include/aws/io/channel_bootstrap.h",
+    "Library/include/aws/io/event_loop.h",
+    "Library/include/aws/io/exports.h",
+    "Library/include/aws/io/file_utils.h",
+    "Library/include/aws/io/future.h",
+    "Library/include/aws/io/host_resolver.h",
+    "Library/include/aws/io/io.h",
+    "Library/include/aws/io/logging.h",
+    "Library/include/aws/io/message_pool.h",
+    "Library/include/aws/io/pem.h",
+    "Library/include/aws/io/pipe.h",
+    "Library/include/aws/io/pkcs11.h",
+    "Library/include/aws/io/retry_strategy.h",
+    "Library/include/aws/io/shared_library.h",
+    "Library/include/aws/io/socket.h",
+    "Library/include/aws/io/socket_channel_handler.h",
+    "Library/include/aws/io/statistics.h",
+    "Library/include/aws/io/stream.h",
+    "Library/include/aws/io/tls_channel_handler.h",
+    "Library/include/aws/io/uri.h",
+    "Library/include/aws/testing/async_stream_tester.h",
+    "Library/include/aws/testing/io_testing_channel.h",
+    "Library/include/aws/testing/stream_tester.h",
+    "Library/lib/aws-c-io.lib",
+    "Library/lib/cmake/aws-c-io/aws-c-io-config.cmake",
+    "Library/lib/cmake/aws-c-io/shared/aws-c-io-targets-release.cmake",
+    "Library/lib/cmake/aws-c-io/shared/aws-c-io-targets.cmake"
+  ],
+  "fn": "aws-c-io-0.20.1-hf7624bd_1.conda",
+  "license": "Apache-2.0",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\aws-c-io-0.20.1-hf7624bd_1",
+    "type": 1
+  },
+  "md5": "b8ac70637648d66390fca743a573b8a2",
+  "name": "aws-c-io",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\aws-c-io-0.20.1-hf7624bd_1.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Library/bin/aws-c-io.dll",
+        "path_type": "hardlink",
+        "sha256": "5fb073b39ef205b3c0a0d8074489a310947b0d04cd3111e57ed200be678120d8",
+        "sha256_in_prefix": "5fb073b39ef205b3c0a0d8074489a310947b0d04cd3111e57ed200be678120d8",
+        "size_in_bytes": 299520
+      },
+      {
+        "_path": "Library/include/aws/io/async_stream.h",
+        "path_type": "hardlink",
+        "sha256": "3fd1581c07f747abf9123767c64677bee2935aee6e9d58bd5515a4fd2568a491",
+        "sha256_in_prefix": "3fd1581c07f747abf9123767c64677bee2935aee6e9d58bd5515a4fd2568a491",
+        "size_in_bytes": 3993
+      },
+      {
+        "_path": "Library/include/aws/io/channel.h",
+        "path_type": "hardlink",
+        "sha256": "170dcf21aa2381bfb6e12905463f207bebf30247ccb679277d7cabf8b6ede7b1",
+        "sha256_in_prefix": "170dcf21aa2381bfb6e12905463f207bebf30247ccb679277d7cabf8b6ede7b1",
+        "size_in_bytes": 20171
+      },
+      {
+        "_path": "Library/include/aws/io/channel_bootstrap.h",
+        "path_type": "hardlink",
+        "sha256": "2524d207a41f4573b476d55f9170b6bf140e61547686d4cf717947e9937b0bc6",
+        "sha256_in_prefix": "2524d207a41f4573b476d55f9170b6bf140e61547686d4cf717947e9937b0bc6",
+        "size_in_bytes": 14386
+      },
+      {
+        "_path": "Library/include/aws/io/event_loop.h",
+        "path_type": "hardlink",
+        "sha256": "1f0725dc1f2d03e9f9cb6de2ec2a7b9027d991e0cb3c4c2bc4067d4877dfaebb",
+        "sha256_in_prefix": "1f0725dc1f2d03e9f9cb6de2ec2a7b9027d991e0cb3c4c2bc4067d4877dfaebb",
+        "size_in_bytes": 10126
+      },
+      {
+        "_path": "Library/include/aws/io/exports.h",
+        "path_type": "hardlink",
+        "sha256": "6e48ef70044ef298fe16622384d4aea4de21e516b0385563f944aa1b1a225e98",
+        "sha256_in_prefix": "6e48ef70044ef298fe16622384d4aea4de21e516b0385563f944aa1b1a225e98",
+        "size_in_bytes": 827
+      },
+      {
+        "_path": "Library/include/aws/io/file_utils.h",
+        "path_type": "hardlink",
+        "sha256": "0e6f709437f216c35584e55c9eef63b29e09404e81bb65bf7ca405cbf99011de",
+        "sha256_in_prefix": "0e6f709437f216c35584e55c9eef63b29e09404e81bb65bf7ca405cbf99011de",
+        "size_in_bytes": 315
+      },
+      {
+        "_path": "Library/include/aws/io/future.h",
+        "path_type": "hardlink",
+        "sha256": "046e2a9ae551f5f8adcc4c50365dbd917d6e80a21a1ea1c7b29b4843f8088aa3",
+        "sha256_in_prefix": "046e2a9ae551f5f8adcc4c50365dbd917d6e80a21a1ea1c7b29b4843f8088aa3",
+        "size_in_bytes": 42256
+      },
+      {
+        "_path": "Library/include/aws/io/host_resolver.h",
+        "path_type": "hardlink",
+        "sha256": "d19e8994ee9b1660ed6795e15c2d20572d12a8932cd3f9d7c941d6ed34ccf089",
+        "sha256_in_prefix": "d19e8994ee9b1660ed6795e15c2d20572d12a8932cd3f9d7c941d6ed34ccf089",
+        "size_in_bytes": 10410
+      },
+      {
+        "_path": "Library/include/aws/io/io.h",
+        "path_type": "hardlink",
+        "sha256": "c0c868877de59789305edfe5f7797a99d3e7ceab1f9e046b48d8142c51f0f6cc",
+        "sha256_in_prefix": "c0c868877de59789305edfe5f7797a99d3e7ceab1f9e046b48d8142c51f0f6cc",
+        "size_in_bytes": 10444
+      },
+      {
+        "_path": "Library/include/aws/io/logging.h",
+        "path_type": "hardlink",
+        "sha256": "7588cb40f56f1c7a8930bcf06020e7961c5d68a99d4d9f6e09e6a8cc96b1c819",
+        "sha256_in_prefix": "7588cb40f56f1c7a8930bcf06020e7961c5d68a99d4d9f6e09e6a8cc96b1c819",
+        "size_in_bytes": 956
+      },
+      {
+        "_path": "Library/include/aws/io/message_pool.h",
+        "path_type": "hardlink",
+        "sha256": "35a967926d74e260ae24a825dfe4c16806dde40c344b62fe5f20b75b8c0bd8d1",
+        "sha256_in_prefix": "35a967926d74e260ae24a825dfe4c16806dde40c344b62fe5f20b75b8c0bd8d1",
+        "size_in_bytes": 2457
+      },
+      {
+        "_path": "Library/include/aws/io/pem.h",
+        "path_type": "hardlink",
+        "sha256": "d97eec9654288414c736dd9f12caf61468110ae4f0a8b7f8924fd310d450cd7e",
+        "sha256_in_prefix": "d97eec9654288414c736dd9f12caf61468110ae4f0a8b7f8924fd310d450cd7e",
+        "size_in_bytes": 4219
+      },
+      {
+        "_path": "Library/include/aws/io/pipe.h",
+        "path_type": "hardlink",
+        "sha256": "0a1ae4c33684e212c39471cbcab562991373bc64246f6992ae32a8a506558964",
+        "sha256_in_prefix": "0a1ae4c33684e212c39471cbcab562991373bc64246f6992ae32a8a506558964",
+        "size_in_bytes": 5722
+      },
+      {
+        "_path": "Library/include/aws/io/pkcs11.h",
+        "path_type": "hardlink",
+        "sha256": "236c0d2932f206058c5dd2d144418eb506e9fa90a7af86f2135db37967557e04",
+        "sha256_in_prefix": "236c0d2932f206058c5dd2d144418eb506e9fa90a7af86f2135db37967557e04",
+        "size_in_bytes": 3002
+      },
+      {
+        "_path": "Library/include/aws/io/retry_strategy.h",
+        "path_type": "hardlink",
+        "sha256": "34086fca74f3a619e2d41a0a5a0347ce56b3173d8f0cea7164611512b1f77492",
+        "sha256_in_prefix": "34086fca74f3a619e2d41a0a5a0347ce56b3173d8f0cea7164611512b1f77492",
+        "size_in_bytes": 11349
+      },
+      {
+        "_path": "Library/include/aws/io/shared_library.h",
+        "path_type": "hardlink",
+        "sha256": "27c9494733e75da4ca45087899a95db893ce33b1cc837b87aa9ab63e212772de",
+        "sha256_in_prefix": "27c9494733e75da4ca45087899a95db893ce33b1cc837b87aa9ab63e212772de",
+        "size_in_bytes": 1202
+      },
+      {
+        "_path": "Library/include/aws/io/socket.h",
+        "path_type": "hardlink",
+        "sha256": "542e973474d685107c3d2fb191caced6152ee27ef87e373327370c2fa2d7d117",
+        "sha256_in_prefix": "542e973474d685107c3d2fb191caced6152ee27ef87e373327370c2fa2d7d117",
+        "size_in_bytes": 18510
+      },
+      {
+        "_path": "Library/include/aws/io/socket_channel_handler.h",
+        "path_type": "hardlink",
+        "sha256": "21bf5c0ee4fd63730ebf25a6d785a44be9f05c27d5adc6db38611ffc6c2b755d",
+        "sha256_in_prefix": "21bf5c0ee4fd63730ebf25a6d785a44be9f05c27d5adc6db38611ffc6c2b755d",
+        "size_in_bytes": 1115
+      },
+      {
+        "_path": "Library/include/aws/io/statistics.h",
+        "path_type": "hardlink",
+        "sha256": "6ff0428f11e957728f55a9e19cda01864e85bdcf4ded3ecdbf6706758a53b48a",
+        "sha256_in_prefix": "6ff0428f11e957728f55a9e19cda01864e85bdcf4ded3ecdbf6706758a53b48a",
+        "size_in_bytes": 1983
+      },
+      {
+        "_path": "Library/include/aws/io/stream.h",
+        "path_type": "hardlink",
+        "sha256": "07e0dd2257b22a96905678be2defa7d5095281d061c2ca1a7470659ee1ba2308",
+        "sha256_in_prefix": "07e0dd2257b22a96905678be2defa7d5095281d061c2ca1a7470659ee1ba2308",
+        "size_in_bytes": 4670
+      },
+      {
+        "_path": "Library/include/aws/io/tls_channel_handler.h",
+        "path_type": "hardlink",
+        "sha256": "646e4cf72bbd259cc0fcbb68d1d72123ad7e843f3341ed3bb1ecd84a9a9d70a9",
+        "sha256_in_prefix": "646e4cf72bbd259cc0fcbb68d1d72123ad7e843f3341ed3bb1ecd84a9a9d70a9",
+        "size_in_bytes": 35580
+      },
+      {
+        "_path": "Library/include/aws/io/uri.h",
+        "path_type": "hardlink",
+        "sha256": "55cac9d5078e9bf2f08fa2a6a420993954ec456f0e8d2db0b1d6f2f135b89d48",
+        "sha256_in_prefix": "55cac9d5078e9bf2f08fa2a6a420993954ec456f0e8d2db0b1d6f2f135b89d48",
+        "size_in_bytes": 239
+      },
+      {
+        "_path": "Library/include/aws/testing/async_stream_tester.h",
+        "path_type": "hardlink",
+        "sha256": "a977816ceeca13a40b1b259805a97ab1854b3ea094ba1f9763a546a00661dbcf",
+        "sha256_in_prefix": "a977816ceeca13a40b1b259805a97ab1854b3ea094ba1f9763a546a00661dbcf",
+        "size_in_bytes": 10154
+      },
+      {
+        "_path": "Library/include/aws/testing/io_testing_channel.h",
+        "path_type": "hardlink",
+        "sha256": "5794c2f8011a017f8971f69357e8ca53240dd0723783893e62611ebe3f0c9048",
+        "sha256_in_prefix": "5794c2f8011a017f8971f69357e8ca53240dd0723783893e62611ebe3f0c9048",
+        "size_in_bytes": 27217
+      },
+      {
+        "_path": "Library/include/aws/testing/stream_tester.h",
+        "path_type": "hardlink",
+        "sha256": "cb4430d0c6e0459dac9f53a3ec7643694daac8be62c0789221f5367e24849bfd",
+        "sha256_in_prefix": "cb4430d0c6e0459dac9f53a3ec7643694daac8be62c0789221f5367e24849bfd",
+        "size_in_bytes": 8873
+      },
+      {
+        "_path": "Library/lib/aws-c-io.lib",
+        "path_type": "hardlink",
+        "sha256": "a8c5ee29f3418ab238cda9a1e6869813f3f5a6f578bfbb3fc1001e011d7b00fb",
+        "sha256_in_prefix": "a8c5ee29f3418ab238cda9a1e6869813f3f5a6f578bfbb3fc1001e011d7b00fb",
+        "size_in_bytes": 93736
+      },
+      {
+        "_path": "Library/lib/cmake/aws-c-io/aws-c-io-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "e6910b67dfc378e41f5feee3e3d8b86af7dafd5b6e13f901ee24f495358af435",
+        "sha256_in_prefix": "e6910b67dfc378e41f5feee3e3d8b86af7dafd5b6e13f901ee24f495358af435",
+        "size_in_bytes": 698
+      },
+      {
+        "_path": "Library/lib/cmake/aws-c-io/shared/aws-c-io-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "8e18de8b0d2eb00c1c2baa33a89666118f26cd30fe9827d1dbf054244bb42ba3",
+        "sha256_in_prefix": "8e18de8b0d2eb00c1c2baa33a89666118f26cd30fe9827d1dbf054244bb42ba3",
+        "size_in_bytes": 909
+      },
+      {
+        "_path": "Library/lib/cmake/aws-c-io/shared/aws-c-io-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "78a4c1144fd31a5f8849e7a37a4069795a6cf0a5f7226507e200356a54b2a5d1",
+        "sha256_in_prefix": "78a4c1144fd31a5f8849e7a37a4069795a6cf0a5f7226507e200356a54b2a5d1",
+        "size_in_bytes": 4444
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "258ff694238417a37d4fefbc889c74237e975900dd6f08b3d76eb479d2bd1a41",
+  "size": 180788,
+  "subdir": "win-64",
+  "timestamp": 1751980268000,
+  "url": "https://conda.anaconda.org/conda-forge/win-64/aws-c-io-0.20.1-hf7624bd_1.conda",
+  "version": "0.20.1"
+}

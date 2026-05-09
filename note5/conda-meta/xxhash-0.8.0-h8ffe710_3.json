@@ -1,0 +1,114 @@
+{
+  "build": "h8ffe710_3",
+  "build_number": 3,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "vc >=14.1,<15.0a0",
+    "vs2015_runtime >=14.16.27012"
+  ],
+  "extracted_package_dir": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\xxhash-0.8.0-h8ffe710_3",
+  "files": [
+    "Library/bin/xxhash.dll",
+    "Library/bin/xxhsum.exe",
+    "Library/include/xxh3.h",
+    "Library/include/xxhash.h",
+    "Library/lib/cmake/xxHash/xxHashConfig.cmake",
+    "Library/lib/cmake/xxHash/xxHashConfigVersion.cmake",
+    "Library/lib/cmake/xxHash/xxHashTargets-release.cmake",
+    "Library/lib/cmake/xxHash/xxHashTargets.cmake",
+    "Library/lib/xxhash.lib",
+    "Library/share/man/man1/xxhsum.1"
+  ],
+  "fn": "xxhash-0.8.0-h8ffe710_3.tar.bz2",
+  "license": "BSD-2-Clause",
+  "link": {
+    "source": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\xxhash-0.8.0-h8ffe710_3",
+    "type": 1
+  },
+  "md5": "155e6d388fe6ffef0fa67acd270e1df3",
+  "name": "xxhash",
+  "package_tarball_full_path": "C:\\Users\\LOTUS\\anaconda3\\pkgs\\xxhash-0.8.0-h8ffe710_3.tar.bz2",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Library/bin/xxhash.dll",
+        "path_type": "hardlink",
+        "sha256": "388065a6fb84bbde2198eeeb739f824fba4d4ee7362833a213756633479e601a",
+        "sha256_in_prefix": "388065a6fb84bbde2198eeeb739f824fba4d4ee7362833a213756633479e601a",
+        "size_in_bytes": 46592
+      },
+      {
+        "_path": "Library/bin/xxhsum.exe",
+        "path_type": "hardlink",
+        "sha256": "8d83d7b16c95f17b0653a19b6e6675dc125d1feb4a6a0471ba5ea9223af9c892",
+        "sha256_in_prefix": "8d83d7b16c95f17b0653a19b6e6675dc125d1feb4a6a0471ba5ea9223af9c892",
+        "size_in_bytes": 48128
+      },
+      {
+        "_path": "Library/include/xxh3.h",
+        "path_type": "hardlink",
+        "sha256": "0470da54e967f02effb3ca436d42c5fe203cb3ef9507cbe41bcac1afd17d1375",
+        "sha256_in_prefix": "0470da54e967f02effb3ca436d42c5fe203cb3ef9507cbe41bcac1afd17d1375",
+        "size_in_bytes": 2393
+      },
+      {
+        "_path": "Library/include/xxhash.h",
+        "path_type": "hardlink",
+        "sha256": "56586c4d24904af1e57b0c4d2c2ff723cc41911a49a27b2497debf179536bc1f",
+        "sha256_in_prefix": "56586c4d24904af1e57b0c4d2c2ff723cc41911a49a27b2497debf179536bc1f",
+        "size_in_bytes": 184809
+      },
+      {
+        "_path": "Library/lib/cmake/xxHash/xxHashConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "50a0e9df3bff9e2671027826ad4ecc0469fb043f9ede38080f3d393b05db7379",
+        "sha256_in_prefix": "50a0e9df3bff9e2671027826ad4ecc0469fb043f9ede38080f3d393b05db7379",
+        "size_in_bytes": 964
+      },
+      {
+        "_path": "Library/lib/cmake/xxHash/xxHashConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "0af68566cbda909650f21d0d6babf22eb20ddb85519ed9ca72b4d4c517412a4f",
+        "sha256_in_prefix": "0af68566cbda909650f21d0d6babf22eb20ddb85519ed9ca72b4d4c517412a4f",
+        "size_in_bytes": 2025
+      },
+      {
+        "_path": "Library/lib/cmake/xxHash/xxHashTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "561e153823edbf8eaf540e4c98d9b5fba19ae2876ed5f92320052fb0e15f465b",
+        "sha256_in_prefix": "561e153823edbf8eaf540e4c98d9b5fba19ae2876ed5f92320052fb0e15f465b",
+        "size_in_bytes": 1304
+      },
+      {
+        "_path": "Library/lib/cmake/xxHash/xxHashTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "ac19642e0dbd0281e01df85de2801668127339f7bee8cc82d29de6b6acaa5260",
+        "sha256_in_prefix": "ac19642e0dbd0281e01df85de2801668127339f7bee8cc82d29de6b6acaa5260",
+        "size_in_bytes": 3498
+      },
+      {
+        "_path": "Library/lib/xxhash.lib",
+        "path_type": "hardlink",
+        "sha256": "a02a92a95da29fe4bff36b138a8f36ac6907d2d2f6c0603b254f51b4bc70599c",
+        "sha256_in_prefix": "a02a92a95da29fe4bff36b138a8f36ac6907d2d2f6c0603b254f51b4bc70599c",
+        "size_in_bytes": 10766
+      },
+      {
+        "_path": "Library/share/man/man1/xxhsum.1",
+        "path_type": "hardlink",
+        "sha256": "6a162f07a9509042b11927c51c8b737b35561cfeaaabb3b746c14720192eba93",
+        "sha256_in_prefix": "6a162f07a9509042b11927c51c8b737b35561cfeaaabb3b746c14720192eba93",
+        "size_in_bytes": 4651
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "27592fe9757af25f3f9e7718c906beadc173e1aded23bb744948f2a023dc66bd",
+  "size": 91292,
+  "subdir": "win-64",
+  "timestamp": 1608561775000,
+  "url": "https://conda.anaconda.org/conda-forge/win-64/xxhash-0.8.0-h8ffe710_3.tar.bz2",
+  "version": "0.8.0"
+}
